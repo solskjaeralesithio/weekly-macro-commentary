@@ -48,7 +48,6 @@ def log_verified(item: str, detail: str = "OK"):
 
 # ---------------------------------------------------------
 # 1. PYDANTIC SCHEMA FOR STRICT STRUCTURED LLM OUTPUT
-#    (Uses typed KeyValueNote lists for 100% Gemini + Claude compatibility)
 # ---------------------------------------------------------
 class KeyValueNote(BaseModel):
     key: str
@@ -631,7 +630,7 @@ def generate_commentary(verified_payload: dict, news_payload: list) -> tuple[Com
         from google.genai import types
 
         client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-        model_id = os.getenv("GEMINI_MODEL", "gemini-2.5-pro")
+        model_id = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
         response = client.models.generate_content(
             model=model_id,
             contents=filled_prompt,
@@ -790,7 +789,6 @@ def main():
 
     narrative, llm_label = generate_commentary(verified_payload, news)
 
-    # Convert KeyValueNote lists to lookup maps for template rendering
     tooltips_map = {item.key: item.text for item in narrative.tile_tooltips}
     earnings_notes_map = {item.key: item.text for item in narrative.earnings_notes}
 
