@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Weekly Macro Commentary — Solskjaer ({{ edition_date }})</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f2f4f3; --surface:#ffffff; --surface-2:#e9ecee;
+    --ink:#12161c; --ink-soft:#525b66; --ink-faint:#89919b;
+    --line:#d7dbe0; --line-strong:#c1c7cd;
+    --accent:#2e5eaa; --accent-soft:#e4ecf9; --accent-ink:#1c3d75;
+    --pos:#1f8a52; --pos-soft:#e2f3e9;
+    --neg:#c23b3b; --neg-soft:#fbe6e6;
+    --shift:#b5432b; --shift-soft:#f7e3dd;
+    --watch:#a8760c; --watch-soft:#f6edd6;
+    --shadow:0 1px 2px rgba(18,22,28,.07),0 6px 16px -10px rgba(18,22,28,.18);
+    --radius:12px;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#0b0e12; --surface:#12161c; --surface-2:#171c23;
+      --ink:#e8eaed; --ink-soft:#a7b0ba; --ink-faint:#6b7480;
+      --line:#262d36; --line-strong:#333c47;
+      --accent:#7ea6f2; --accent-soft:#1b2740; --accent-ink:#bcd2fb;
+      --pos:#49c084; --pos-soft:#123324;
+      --neg:#e8706f; --neg-soft:#3a1c1c;
+      --shift:#e58469; --shift-soft:#3a231a;
+      --watch:#e3b74e; --watch-soft:#332911;
+      --shadow:0 1px 2px rgba(0,0,0,.5),0 6px 20px -10px rgba(0,0,0,.6);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0b0e12; --surface:#12161c; --surface-2:#171c23;
+    --ink:#e8eaed; --ink-soft:#a7b0ba; --ink-faint:#6b7480;
+    --line:#262d36; --line-strong:#333c47;
+    --accent:#7ea6f2; --accent-soft:#1b2740; --accent-ink:#bcd2fb;
+    --pos:#49c084; --pos-soft:#123324;
+    --neg:#e8706f; --neg-soft:#3a1c1c;
+    --shift:#e58469; --shift-soft:#3a231a;
+    --watch:#e3b74e; --watch-soft:#332911;
+    --shadow:0 1px 2px rgba(0,0,0,.5),0 6px 20px -10px rgba(0,0,0,.6);
+    color-scheme: dark;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:'Libre Franklin',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:15px; line-height:1.5; -webkit-font-smoothing:antialiased;
+    padding-inline:16px;
+  }
+  .wrap{max-width:1040px;margin:0 auto;}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif; text-wrap:balance; margin:0;}
+  .num, td.num, .mono{font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,monospace; font-variant-numeric:tabular-nums;}
+  a{color:var(--accent); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+
+  /* header */
+  header.masthead{
+    position:sticky; top:0; z-index:20;
+    background:var(--paper); border-bottom:1px solid var(--line);
+    padding-block:14px 12px; margin-inline:-16px; padding-inline:16px;
+  }
+  .masthead-row{display:flex; align-items:flex-start; justify-content:space-between; gap:12px; flex-wrap:wrap;}
+  .wordmark{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;}
+  .wordmark h1{font-size:24px; font-weight:700; letter-spacing:-.01em;}
+  .wordmark .tag{font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--accent-ink); background:var(--accent-soft); padding:2px 8px; border-radius:999px; font-weight:700;}
+  :root[data-theme="dark"] .wordmark .tag{color:var(--accent);}
+  .meta{text-align:right; font-size:12.5px; color:var(--ink-soft); line-height:1.5;}
+  .meta .cadence{color:var(--ink-faint); font-size:11.5px;}
+  .header-actions{display:flex; gap:8px; justify-content:flex-end; align-items:center; margin-top:5px;}
+  .theme-btn, .archive-link{
+    border:1px solid var(--line-strong); background:var(--surface); color:var(--ink);
+    border-radius:8px; padding:4px 10px; font-size:12px; font-weight:600; cursor:pointer;
+    font-family:inherit; display:inline-flex; align-items:center; gap:4px;
+  }
+  .archive-link{color:var(--accent-ink); background:var(--accent-soft); border-color:transparent;}
+  :root[data-theme="dark"] .archive-link{color:var(--accent);}
+  .subline{font-size:13px; color:var(--ink-soft); margin-top:6px;}
+  .offcycle{display:block; margin-top:8px; font-size:12.5px; font-weight:600; color:var(--watch); background:var(--watch-soft); border-radius:8px; padding:7px 11px; line-height:1.45;}
+
+  main{padding-block:22px 40px; display:flex; flex-direction:column; gap:34px;}
+  section{display:flex; flex-direction:column; gap:14px;}
+  .section-head{display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; border-bottom:1px solid var(--line); padding-bottom:8px;}
+  .section-head h2{font-size:20px; font-weight:600;}
+  .section-note{font-size:11.5px; color:var(--ink-faint); font-family:'IBM Plex Mono',monospace;}
+
+  /* tape strip */
+  .tape-strip{display:grid; grid-template-columns:repeat(auto-fit,minmax(125px,1fr)); gap:8px;}
+  .tape-item{background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:8px 11px; box-shadow:var(--shadow);}
+  .tape-item .tl{font-size:10.5px; font-weight:700; text-transform:uppercase; color:var(--ink-faint); letter-spacing:.04em;}
+  .tape-item .tv{font-size:15px; font-weight:600; margin-top:2px;}
+  .tape-item .tc{font-size:11px; font-weight:600;}
+  .pos-txt{color:var(--pos);} .neg-txt{color:var(--neg);} .flat-txt{color:var(--ink-soft);}
+
+  /* alerts */
+  .alerts{display:flex; flex-direction:column; gap:8px;}
+  .alert{
+    display:grid; grid-template-columns:auto 1fr; gap:8px 14px;
+    background:var(--surface); border:1px solid var(--line); border-left-width:4px;
+    border-radius:var(--radius); padding:12px 14px; box-shadow:var(--shadow);
+  }
+  .alert.shift{border-left-color:var(--shift);}
+  .alert.watch{border-left-color:var(--watch);}
+  .alert .badge{
+    grid-row:1/3; align-self:start; display:inline-flex; align-items:center; gap:5px;
+    font-size:10.5px; font-weight:700; letter-spacing:.05em; text-transform:uppercase;
+    padding:4px 8px; border-radius:999px; white-space:nowrap;
+  }
+  .alert.shift .badge{color:var(--shift); background:var(--shift-soft);}
+  .alert.watch .badge{color:var(--watch); background:var(--watch-soft);}
+  .alert h3{font-size:14.5px; font-weight:600;}
+  .alert p{margin:0; font-size:13px; color:var(--ink-soft); grid-column:2;}
+
+  /* briefing */
+  .briefing{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; box-shadow:var(--shadow);}
+  .briefing ul{margin:0; padding-left:0; list-style:none; display:flex; flex-direction:column; gap:10px;}
+  .briefing li{display:flex; gap:10px; font-size:13.5px; line-height:1.55;}
+  .briefing li::before{content:"\2022"; color:var(--accent); font-weight:700; flex:none;}
+
+  /* tiles */
+  .tile-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(175px,1fr)); gap:10px;}
+  .tile{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    padding:12px 14px; display:flex; flex-direction:column; gap:5px; box-shadow:var(--shadow);
+    position:relative;
+  }
+  .tile .tlabel{font-size:11px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:.04em; font-weight:600;}
+  .tile .tval{font-size:19px; font-weight:600; letter-spacing:-.01em;}
+  .tile .tsub{font-size:11.5px; color:var(--ink-soft);}
+  .chip{display:inline-flex; align-items:center; gap:4px; font-size:11px; font-weight:600; padding:2px 7px; border-radius:999px; width:fit-content;}
+  .chip.pos{color:var(--pos); background:var(--pos-soft);}
+  .chip.neg{color:var(--neg); background:var(--neg-soft);}
+  .chip.flat{color:var(--ink-soft); background:var(--surface-2);}
+  [data-tip]{cursor:help; border-bottom:1px dotted var(--ink-faint);}
+  [data-tip]:hover::after{
+    content:attr(data-tip); position:absolute; left:0; bottom:100%; margin-bottom:6px;
+    background:var(--ink); color:var(--paper); font-size:11px; line-height:1.4; padding:6px 9px;
+    border-radius:7px; width:max-content; max-width:230px; z-index:10; box-shadow:var(--shadow);
+    font-family:'Libre Franklin',sans-serif; font-weight:400;
+  }
+  .spark{display:block; margin-top:2px;}
+  .spark-cap{font-size:10px; color:var(--ink-faint);}
+
+  .tldr{
+    background:var(--accent-soft); border:1px solid var(--line); border-left:4px solid var(--accent);
+    border-radius:var(--radius); padding:13px 16px; font-size:13.5px; line-height:1.6; color:var(--ink);
+  }
+  .tldr .dir{display:block; font-weight:700; font-family:'Fraunces',serif; font-size:15px; margin-bottom:4px; color:var(--accent-ink);}
+  :root[data-theme="dark"] .tldr .dir{color:var(--accent);}
+
+  /* two-column STI movers grid */
+  .movers-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:12px;}
+  .mover-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:12px 14px; box-shadow:var(--shadow);}
+  .mover-card h3{font-size:13.5px; font-weight:700; margin-bottom:8px; font-family:'Libre Franklin',sans-serif; text-transform:uppercase; letter-spacing:.04em;}
+  .mover-row{display:flex; justify-content:space-between; align-items:center; padding:6px 0; border-bottom:1px solid var(--line); font-size:13px;}
+  .mover-row:last-child{border-bottom:none;}
+
+  /* dynamic charts */
+  .chart-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:14px 16px; box-shadow:var(--shadow);}
+  .chart-card h3{font-size:13.5px; font-weight:600; margin-bottom:4px;}
+  .chart-sub{font-size:11.5px; color:var(--ink-faint); margin-bottom:10px; font-family:'IBM Plex Mono',monospace;}
+  svg text{font-family:'IBM Plex Mono',monospace; fill:var(--ink-soft);}
+  .legend{display:flex; gap:16px; font-size:11.5px; color:var(--ink-soft); margin-top:6px; flex-wrap:wrap;}
+  .legend span{display:inline-flex; align-items:center; gap:5px;}
+  .legend i{width:10px; height:10px; border-radius:3px; display:inline-block;}
+
+  /* tables */
+  .table-wrap{overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--surface); box-shadow:var(--shadow);}
+  table{width:100%; border-collapse:collapse; font-size:12.8px; min-width:580px;}
+  th,td{padding:9px 12px; text-align:left; border-bottom:1px solid var(--line);}
+  thead th{font-size:10.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--ink-faint); font-weight:700; background:var(--surface-2); white-space:nowrap;}
+  tbody tr:last-child td{border-bottom:none;}
+  tr.region-row td, tr.sector-group-row td{
+    background:var(--surface-2); font-weight:700; font-size:11px; text-transform:uppercase;
+    letter-spacing:.06em; color:var(--accent-ink); padding:6px 12px;
+  }
+  :root[data-theme="dark"] tr.region-row td, :root[data-theme="dark"] tr.sector-group-row td{color:var(--accent);}
+  td.num, th.num{text-align:right; font-family:'IBM Plex Mono',monospace; white-space:nowrap;}
+  td.num.pos{color:var(--pos);}
+  td.num.neg{color:var(--neg);}
+  td.ticker{font-family:'IBM Plex Mono',monospace; font-weight:600; white-space:nowrap;}
+  td.wrap-cell{white-space:normal; min-width:210px; line-height:1.45;}
+  .pill{display:inline-block; font-size:10.5px; font-weight:700; padding:2px 7px; border-radius:999px; white-space:nowrap;}
+  .pill.pending{color:var(--watch); background:var(--watch-soft);}
+  .pill.structure{color:var(--accent-ink); background:var(--accent-soft);}
+  :root[data-theme="dark"] .pill.structure{color:var(--accent);}
+
+  .later-list{display:flex; flex-direction:column; gap:8px;}
+  .later-item{display:flex; gap:12px; align-items:baseline; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:10px 14px; box-shadow:var(--shadow); font-size:13px;}
+  .later-item .ldate{font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--accent-ink); font-weight:600; flex:none; width:115px;}
+  :root[data-theme="dark"] .later-item .ldate{color:var(--accent);}
+
+  footer{border-top:1px solid var(--line); padding-block:20px 36px; font-size:11.5px; color:var(--ink-faint); line-height:1.7;}
+  footer h4{font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-soft); margin:0 0 6px; font-family:'Libre Franklin',sans-serif;}
+  footer .foot-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; margin-bottom:16px;}
+
+  @media (max-width:560px){
+    .wordmark h1{font-size:21px;}
+    .meta{text-align:left;}
+    .masthead-row{flex-direction:column;}
+    .header-actions{justify-content:flex-start;}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="masthead-row">
+      <div class="wordmark">
+        <h1>Weekly Macro Commentary — Solskjaer</h1>
+        <span class="tag">Institutional &amp; Retail Desk</span>
+      </div>
+      <div class="meta">
+        <div>Updated {{ updated_sgt }}</div>
+        <div class="cadence">Publishes Mondays ~9:45am SGT · Engine: {{ llm_label }}</div>
+        <div class="header-actions">
+          <a class="archive-link" href="{{ archive_href }}">Past Editions &rarr;</a>
+          <button class="theme-btn" id="themeToggle" type="button" aria-pressed="false">Dark mode</button>
+        </div>
+      </div>
+    </div>
+    <div class="subline">Cross-asset macro, nominal &amp; real yields, credit, commodities, digital assets, global indices, and Singapore desk.</div>
+    <div class="offcycle">{{ narrative.masthead_banner }}</div>
+  </header>
+
+  <main>
+
+    <!-- 1. MONDAY MORNING TAPE CHECK -->
+    <section id="tape">
+      <div class="section-head">
+        <h2>Monday morning tape check</h2>
+        <span class="section-note">live SGT snapshot · US/EU Friday close vs. Asia &amp; futures open</span>
+      </div>
+      <div class="tape-strip">
+        {% for item in tape_items %}
+        <div class="tape-item">
+          <div class="tl">{{ item.label }}</div>
+          <div class="tv num">{{ item.price }}</div>
+          <div class="tc num {{ item.cls }}">{{ item.chg }}</div>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+
+    <!-- 2. REGIME ALERTS & OUT-OF-THE-BOX CATALYSTS -->
+    <section id="alerts">
+      <div class="section-head">
+        <h2>Regime alerts &amp; out-of-the-box catalysts</h2>
+        <span class="section-note">structural shifts, liquidity shocks &amp; market plumbing · severity ordered</span>
+      </div>
+      <div class="alerts">
+        {% for a in narrative.regime_alerts %}
+        <div class="alert {{ a.severity }}">
+          <span class="badge">{% if a.severity == 'shift' %}&#9650; Trend shift{% else %}&#9679; Watch{% endif %}</span>
+          <h3>{{ a.headline }}</h3>
+          <p>{{ a.body }}</p>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+
+    <!-- 3. FRIDAY WRAP & WEEKEND HANDOVER -->
+    <section id="briefing">
+      <div class="section-head">
+        <h2>Friday wrap &amp; weekend handover</h2>
+        <span class="section-note">US/EU Fri close, weekend crypto/geopolitics &amp; Mon Asia open</span>
+      </div>
+      <div class="briefing">
+        <ul>
+          {% for b in narrative.friday_wrap_bullets %}
+          <li><span>{{ b | safe }}</span></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. RATES, REAL YIELDS, CREDIT & VOLATILITY -->
+    <section id="rates">
+      <div class="section-head">
+        <h2>Rates, real yields, credit &amp; volatility</h2>
+        <span class="section-note">nominal &amp; TIPS curve, VIX implied vol &amp; HY corporate credit</span>
+      </div>
+      <div class="tile-grid">
+        {% if fed_funds_str %}
+        <div class="tile">
+          <span class="tlabel">Fed funds target</span>
+          <span class="tval">{{ fed_funds_str }}</span>
+          <span class="chip flat">FOMC Target Range</span>
+          <svg class="spark" width="70" height="18" viewBox="0 0 70 18" aria-hidden="true">
+            <rect x="2" y="4" width="8" height="12" rx="3" fill="var(--accent)" opacity="0.55"/>
+            <rect x="18" y="6" width="8" height="10" rx="3" fill="var(--accent)" opacity="0.7"/>
+            <rect x="34" y="8" width="8" height="8" rx="3" fill="var(--accent)" opacity="0.85"/>
+            <rect x="50" y="8" width="8" height="8" rx="3" fill="var(--accent)"/>
+          </svg>
+          <span class="spark-cap">recent FOMC policy path</span>
+        </div>
+        {% endif %}
+        {% for t in rates_tiles %}
+        <div class="tile">
+          <span class="tlabel">{{ t.label }}</span>
+          <span class="tval num">{{ t.val }}</span>
+          <span class="chip {{ t.chip_cls }}" {% if narrative.tile_tooltips.get(t.key) %}data-tip="{{ narrative.tile_tooltips.get(t.key) }}"{% endif %}>{{ t.sub }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      {{ charts_by_section.get('rates', '') | safe }}
+      <div class="tldr">
+        <span class="dir">{{ narrative.section_tldrs.rates.headline }}</span>
+        {{ narrative.section_tldrs.rates.analysis }}
+      </div>
+    </section>
+
+    <!-- 5. COMMODITIES & DIGITAL ASSETS -->
+    <section id="commodities-crypto">
+      <div class="section-head">
+        <h2>Commodities &amp; digital assets</h2>
+        <span class="section-note">energy, precious &amp; industrial metals, 24/7 crypto liquidity</span>
+      </div>
+      <div class="tile-grid">
+        {% for t in comm_crypto_tiles %}
+        <div class="tile">
+          <span class="tlabel">{{ t.label }}</span>
+          <span class="tval num">{{ t.val }}</span>
+          <span class="chip {{ t.chip_cls }}" {% if narrative.tile_tooltips.get(t.key) %}data-tip="{{ narrative.tile_tooltips.get(t.key) }}"{% endif %}>{{ t.sub }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      {{ charts_by_section.get('commodities_crypto', '') | safe }}
+      <div class="tldr">
+        <span class="dir">{{ narrative.section_tldrs.commodities_crypto.headline }}</span>
+        {{ narrative.section_tldrs.commodities_crypto.analysis }}
+      </div>
+    </section>
+
+    <!-- 6. US GROWTH, INFLATION & JOBS -->
+    <section id="macro">
+      <div class="section-head">
+        <h2>US growth, inflation &amp; jobs</h2>
+        <span class="section-note">double-confirmed FRED / BLS / BEA official releases</span>
+      </div>
+      <div class="tile-grid">
+        {% for t in macro_tiles %}
+        <div class="tile">
+          <span class="tlabel">{{ t.label }}</span>
+          <span class="tval num">{{ t.val }}</span>
+          <span class="chip {{ t.chip_cls }}" {% if narrative.tile_tooltips.get(t.key) %}data-tip="{{ narrative.tile_tooltips.get(t.key) }}"{% endif %}>{{ t.sub }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      {{ charts_by_section.get('macro', '') | safe }}
+      <div class="tldr">
+        <span class="dir">{{ narrative.section_tldrs.macro.headline }}</span>
+        {{ narrative.section_tldrs.macro.analysis }}
+      </div>
+    </section>
+
+    <!-- 7. US EQUITIES & GICS SECTOR ROTATION -->
+    <section id="us-equities">
+      <div class="section-head">
+        <h2>US equities &amp; GICS sector rotation</h2>
+        <span class="section-note">broad US benchmarks paired with 11 GICS sector ETFs · unified 1W / 1M / YTD windows</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Ticker</th><th>US Index</th><th class="num">Last</th><th class="num">1W</th><th class="num">1M</th><th class="num">YTD</th></tr>
+          </thead>
+          <tbody>
+            {% for r in us_indices_table %}
+            <tr>
+              <td class="ticker">{{ r.ticker }}</td>
+              <td>{{ r.name }}</td>
+              <td class="num">{{ r.price }}</td>
+              <td class="num {{ r.c_1w }}">{{ r.r_1w }}</td>
+              <td class="num {{ r.c_1m }}">{{ r.r_1m }}</td>
+              <td class="num {{ r.c_ytd }}">{{ r.r_ytd }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>ETF</th><th>GICS Sector</th><th class="num">Last</th><th class="num">1W</th><th class="num">1M</th><th class="num">YTD</th></tr>
+          </thead>
+          <tbody>
+            {% for r in sector_table %}
+            <tr>
+              <td class="ticker">{{ r.ticker }}</td>
+              <td>{{ r.name }}</td>
+              <td class="num">{{ r.price }}</td>
+              <td class="num {{ r.c_1w }}">{{ r.r_1w }}</td>
+              <td class="num {{ r.c_1m }}">{{ r.r_1m }}</td>
+              <td class="num {{ r.c_ytd }}">{{ r.r_ytd }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {{ charts_by_section.get('us_equities', '') | safe }}
+      <div class="tldr">
+        <span class="dir">{{ narrative.section_tldrs.us_equities.headline }}</span>
+        {{ narrative.section_tldrs.us_equities.analysis }}
+      </div>
+    </section>
+
+    <!-- 8. EUROPE & ASIA-PACIFIC MARKETS (ORDERED BY MARKET SIZE & IMPORTANCE) -->
+    <section id="global-markets">
+      <div class="section-head">
+        <h2>Europe &amp; Asia-Pacific markets</h2>
+        <span class="section-note">ordered by regional exchange market cap &amp; liquidity · Singapore listed last</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Ticker</th><th>Benchmark / Exchange</th><th class="num">Last</th><th class="num">1W</th><th class="num">1M</th><th class="num">YTD</th></tr>
+          </thead>
+          <tbody>
+            <tr class="region-row"><td colspan="6">Europe (Ordered by Exchange Scale)</td></tr>
+            {% for r in europe_indices_table %}
+            <tr>
+              <td class="ticker">{{ r.ticker }}</td>
+              <td>{{ r.name }}</td>
+              <td class="num">{{ r.price }}</td>
+              <td class="num {{ r.c_1w }}">{{ r.r_1w }}</td>
+              <td class="num {{ r.c_1m }}">{{ r.r_1m }}</td>
+              <td class="num {{ r.c_ytd }}">{{ r.r_ytd }}</td>
+            </tr>
+            {% endfor %}
+            <tr class="region-row"><td colspan="6">Asia-Pacific (Ordered by Exchange Scale &amp; Importance)</td></tr>
+            {% for r in asia_indices_table %}
+            <tr>
+              <td class="ticker">{{ r.ticker }}</td>
+              <td>{{ r.name }}</td>
+              <td class="num">{{ r.price }}</td>
+              <td class="num {{ r.c_1w }}">{{ r.r_1w }}</td>
+              <td class="num {{ r.c_1m }}">{{ r.r_1m }}</td>
+              <td class="num {{ r.c_ytd }}">{{ r.r_ytd }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {{ charts_by_section.get('global_markets', '') | safe }}
+      <div class="tldr">
+        <span class="dir">{{ narrative.section_tldrs.global_markets.headline }}</span>
+        {{ narrative.section_tldrs.global_markets.analysis }}
+      </div>
+    </section>
+
+    <!-- 9. SINGAPORE DESK: STI MOVERS & CONCISE LOCAL RATES -->
+    <section id="singapore">
+      <div class="section-head">
+        <h2>Singapore desk: STI constituent movers &amp; local rates</h2>
+        <span class="section-note">SGX 30-stock weekly leaders/laggards &amp; MAS / SORA snapshot</span>
+      </div>
+
+      {% if sti_gainers or sti_losers %}
+      <div class="movers-grid">
+        <div class="mover-card">
+          <h3 class="pos-txt">&#9650; STI Top Weekly Gainers (1W)</h3>
+          {% for g in sti_gainers %}
+          <div class="mover-row">
+            <span><strong>{{ g.name }}</strong> <span class="mono" style="font-size:11px;color:var(--ink-faint);">({{ g.symbol }})</span></span>
+            <span class="num pos-txt">S${{ g.price }} ({{ g.r_1w_str }})</span>
+          </div>
+          {% endfor %}
+        </div>
+        <div class="mover-card">
+          <h3 class="neg-txt">&#9660; STI Top Weekly Losers (1W)</h3>
+          {% for l in sti_losers %}
+          <div class="mover-row">
+            <span><strong>{{ l.name }}</strong> <span class="mono" style="font-size:11px;color:var(--ink-faint);">({{ l.symbol }})</span></span>
+            <span class="num neg-txt">S${{ l.price }} ({{ l.r_1w_str }})</span>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+
+      <div class="briefing" style="padding:12px 16px;">
+        <p style="margin:0;font-size:13.5px;line-height:1.55;"><strong>STI Tape &amp; Constituent Drivers:</strong> {{ narrative.sti_movers_commentary }}</p>
+      </div>
+
+      <div class="tile-grid">
+        <div class="tile">
+          <span class="tlabel">MAS NEER stance</span>
+          <span class="tval" style="font-size:16px;">Appreciating band</span>
+          <span class="tsub">Quarterly policy reviews (Jan/Apr/Jul/Oct)</span>
+          <svg class="spark" width="70" height="18" viewBox="0 0 70 18" aria-hidden="true">
+            <rect x="2" y="10" width="8" height="6" rx="3" fill="var(--accent)" opacity="0.55"/>
+            <rect x="18" y="7" width="8" height="9" rx="3" fill="var(--accent)" opacity="0.75"/>
+            <rect x="34" y="4" width="8" height="12" rx="3" fill="var(--accent)"/>
+            <rect x="50" y="4" width="8" height="12" rx="3" fill="var(--accent)" opacity="0.6"/>
+          </svg>
+          <span class="spark-cap">SGD NEER slope trajectory</span>
+        </div>
+        {% for t in sg_tiles %}
+        <div class="tile">
+          <span class="tlabel">{{ t.label }}</span>
+          <span class="tval num">{{ t.val }}</span>
+          <span class="chip {{ t.chip_cls }}" {% if narrative.tile_tooltips.get(t.key) %}data-tip="{{ narrative.tile_tooltips.get(t.key) }}"{% endif %}>{{ t.sub }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      {{ charts_by_section.get('singapore', '') | safe }}
+      <div class="tldr">
+        <span class="dir">{{ narrative.section_tldrs.singapore.headline }}</span>
+        {{ narrative.section_tldrs.singapore.analysis }}
+      </div>
+    </section>
+
+    <!-- 10. BINARY EVENT SCENARIO MATRIX -->
+    <section id="scenarios">
+      <div class="section-head">
+        <h2>Binary event scenario matrix</h2>
+        <span class="section-note">cross-asset reaction trees for this week&rsquo;s top catalysts</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Catalyst (SGT)</th><th>Hawkish / Upside Shock</th><th>Base Case (Consensus)</th><th>Dovish / Downside Shock</th></tr>
+          </thead>
+          <tbody>
+            {% for row in narrative.binary_event_matrix %}
+            <tr>
+              <td class="ticker wrap-cell">{{ row.event }}</td>
+              <td class="wrap-cell">{{ row.hawkish_upside }}</td>
+              <td class="wrap-cell">{{ row.base_case }}</td>
+              <td class="wrap-cell">{{ row.dovish_downside }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 11. EARNINGS RADAR (GROUPED BY SECTOR) -->
+    {% if earnings_grouped %}
+    <section id="earnings">
+      <div class="section-head">
+        <h2>Earnings radar by sector</h2>
+        <span class="section-note">key bellwethers reporting this week · grouped by GICS sector</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Company</th><th>Report Window</th><th class="num">EPS Est.</th><th>Institutional Read-Through</th></tr>
+          </thead>
+          <tbody>
+            {% for sector_name, items in earnings_grouped.items() %}
+            <tr class="sector-group-row"><td colspan="4">{{ sector_name }}</td></tr>
+              {% for e in items %}
+              <tr>
+                <td class="ticker">{{ e.name }} ({{ e.symbol }})</td>
+                <td>{{ e.when }}</td>
+                <td class="num">{{ e.eps_est }}</td>
+                <td class="wrap-cell">{{ narrative.earnings_notes.get(e.symbol, e.fallback_note) }}</td>
+              </tr>
+              {% endfor %}
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+    {% endif %}
+
+    <!-- 12. WEEK AHEAD & MARKET STRUCTURE CALENDAR -->
+    {% if week_ahead_calendar %}
+    <section id="week-ahead">
+      <div class="section-head">
+        <h2>Week ahead &amp; market structure calendar</h2>
+        <span class="section-note">scheduled macro catalysts &amp; OpEx / Witching dates</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Date</th><th>Event / Catalyst</th><th>Type</th><th>Notes</th></tr>
+          </thead>
+          <tbody>
+            {% for c in week_ahead_calendar %}
+            <tr>
+              <td class="ticker">{{ c.date }}</td>
+              <td class="wrap-cell">{{ c.title }}</td>
+              <td><span class="pill {{ c.badge_cls }}">{{ c.category }}</span></td>
+              <td class="wrap-cell">{{ c.note }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+    {% endif %}
+
+    <!-- 13. BEYOND NEXT WEEK -->
+    <section id="beyond">
+      <div class="section-head">
+        <h2>Beyond next week</h2>
+        <span class="section-note">14-day to 6-week structural horizon</span>
+      </div>
+      <div class="later-list">
+        {% for item in narrative.beyond_next_week %}
+        <div class="later-item">
+          <span class="ldate">{{ item.date_label }}</span>
+          <span>{{ item.description }}</span>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="foot-grid">
+      <div>
+        <h4>Section boundaries</h4>
+        Alerts highlight regime breaks and out-of-the-box market-plumbing risks. Friday wrap covers the prior US/EU close, weekend developments, and live Monday SGT Asia pricing. Return tables share identical lookback windows. Scenario trees map asymmetric cross-asset reactions. No item repeats across sections.
+      </div>
+      <div>
+        <h4>Verified primary sources</h4>
+        Equities, futures, FX, commodities &amp; crypto via exchange-fed Yahoo Finance endpoints &middot; US macro, TIPS real yields &amp; ICE BofA credit spreads via Federal Reserve Economic Data (FRED) &middot; Singapore SORA &amp; FX benchmarks via Monetary Authority of Singapore (MAS) API &middot; Earnings via Finnhub &middot; News streams via Dow Jones, CNBC, CoinDesk, and CNA RSS.
+      </div>
+      <div>
+        <h4>Methodology &amp; validation</h4>
+        All figures pass cross-source validation prior to synthesis; unverified or stale prints are omitted automatically. Automated deterministic build triggered at {{ updated_sgt }}.
+      </div>
+    </div>
+    <div>Weekly Macro Commentary — Solskjaer. Published for informational and educational purposes only; not personalized investment advice. All figures are programmatically ingested from primary feeds and should be independently verified before execution.</div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var btn = document.getElementById('themeToggle');
+  var root = document.documentElement;
+  function apply(mode){
+    if(mode === 'dark'){ root.setAttribute('data-theme','dark'); btn.textContent = 'Light mode'; btn.setAttribute('aria-pressed','true'); }
+    else { root.setAttribute('data-theme','light'); btn.textContent = 'Dark mode'; btn.setAttribute('aria-pressed','false'); }
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('wmc-theme'); } catch(e) {}
+  if(saved){ apply(saved); }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var next = current === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('wmc-theme', next); } catch(e) {}
+  });
+})();
+</script>
+</body>
+</html>
+
+
