@@ -48,7 +48,13 @@ def log_verified(item: str, detail: str = "OK"):
 
 # ---------------------------------------------------------
 # 1. PYDANTIC SCHEMA FOR STRICT STRUCTURED LLM OUTPUT
+#    (Uses typed KeyValueNote lists for 100% Gemini + Claude compatibility)
 # ---------------------------------------------------------
+class KeyValueNote(BaseModel):
+    key: str
+    text: str
+
+
 class RegimeAlert(BaseModel):
     severity: Literal["shift", "watch"]
     headline: str
@@ -102,11 +108,11 @@ class CommentaryOutput(BaseModel):
     masthead_banner: str
     regime_alerts: List[RegimeAlert]
     friday_wrap_bullets: List[str]
-    tile_tooltips: Dict[str, str]
+    tile_tooltips: List[KeyValueNote]
     section_tldrs: AllTLDRs
     sti_movers_commentary: str
     dynamic_charts: List[DynamicChart]
-    earnings_notes: Dict[str, str]
+    earnings_notes: List[KeyValueNote]
     binary_event_matrix: List[BinaryScenario]
     beyond_next_week: List[BeyondItem]
 
@@ -140,7 +146,7 @@ TICKERS = {
     "VIX": ("^VIX", "CBOE VIX Index", None),
     "VVIX": ("^VVIX", "CBOE VVIX (Vol of Vol)", None),
     "HYG": ("HYG", "High-Yield Corp Bond ETF", None),
-    # FX Crosses (USD/CNH excluded per user specification)
+    # FX Crosses
     "DXY": ("DX-Y.NYB", "US Dollar Index (DXY)", "DX=F"),
     "USDJPY": ("USDJPY=X", "USD / JPY", None),
     "USDSGD": ("USDSGD=X", "USD / SGD", None),
@@ -188,7 +194,7 @@ def pull_single_ticker(symbol: str, ytd_start: str) -> Optional[dict]:
     last_date = closes.index[-1].date()
     age_days = (NOW_SGT.date() - last_date).days
     if age_days > 6:
-        return None  # Stale market print rejected
+        return None
 
     last_px = float(closes.iloc[-1])
     prev_1d = float(closes.iloc[-2])
@@ -214,16 +220,16 @@ def fetch_verified_market_data() -> dict:
         try:
             p_data = pull_single_ticker(primary_sym, ytd_start)
             if p_data is None and confirm_sym:
-                # Try secondary symbol if primary failed
                 p_data = pull_single_ticker(confirm_sym, ytd_start)
                 if p_data:
-                    AUDIT_LOG["cross_check_warnings"].append(f"{key}: primary {primary_sym} unavailable; verified via fallback {confirm_sym}")
+                    AUDIT_LOG["cross_check_warnings"].append(
+                        f"{key}: primary {primary_sym} unavailable; verified via fallback {confirm_sym}"
+                    )
 
             if p_data is None:
                 log_omission(f"Market:{key} ({primary_sym})", "Empty or stale (>6 days) price history")
                 continue
 
-            # Cross-confirm directional 1W return when confirm_sym is an index/ETF pair
             if confirm_sym and primary_sym != confirm_sym:
                 c_data = pull_single_ticker(confirm_sym, ytd_start)
                 if c_data and abs(p_data["r_1w"] - c_data["r_1w"]) > 2.5:
@@ -372,7 +378,6 @@ def fetch_verified_fred() -> dict:
         except Exception as e:
             log_omission(f"FRED:{key}", f"Exception: {e}")
 
-    # Cross-confirm US 10Y yield against Yahoo ^TNX
     if "US10Y" in out:
         try:
             tnx = yf.Ticker("^TNX").history(period="5d")["Close"].dropna()
@@ -416,7 +421,6 @@ def fetch_verified_mas(market_data: dict) -> dict:
     except Exception as e:
         log_omission("MAS:SORA", f"Exception: {e}")
 
-    # Cross-confirm USD/SGD against MAS FX dataset
     if "USDSGD" in market_data:
         sg_out["usdsgd"] = market_data["USDSGD"]
         try:
@@ -668,14 +672,12 @@ def generate_commentary(verified_payload: dict, news_payload: list) -> tuple[Com
 # 10. ARCHIVE INDEX & DIAGNOSTIC AUDIT LOG BUILDERS
 # ---------------------------------------------------------
 def rebuild_archive_index(latest_banner: str, llm_label: str):
-    """Generates archive/index.html listing all chronological Macro Commentary editions."""
     meta_path = "archive/editions.json"
     editions = []
     if os.path.exists(meta_path):
         with open(meta_path, "r", encoding="utf-8") as f:
             editions = json.load(f)
 
-    # Update or prepend current edition
     filename = f"Macro Commentary - {EDITION_DATE}.html"
     editions = [e for e in editions if e.get("date") != EDITION_DATE]
     editions.insert(0, {
@@ -725,7 +727,6 @@ def rebuild_archive_index(latest_banner: str, llm_label: str):
 
 
 def write_audit_report(llm_label: str, duration_sec: float):
-    """Writes a separate diagnostic & performance report under logs/."""
     AUDIT_LOG["duration_sec"] = round(duration_sec, 2)
     report_path = f"logs/build-report-{EDITION_DATE}.md"
 
@@ -788,6 +789,10 @@ def main():
     }
 
     narrative, llm_label = generate_commentary(verified_payload, news)
+
+    # Convert KeyValueNote lists to lookup maps for template rendering
+    tooltips_map = {item.key: item.text for item in narrative.tile_tooltips}
+    earnings_notes_map = {item.key: item.text for item in narrative.earnings_notes}
 
     # 1. Top Tape Strip
     tape_keys = ["ES", "NQ", "SPX", "DXY", "USDSGD", "USDJPY", "N225", "HSI", "STI", "BTC", "ETH"]
@@ -929,6 +934,8 @@ def main():
         updated_sgt=UPDATED_SGT_STR,
         llm_label=llm_label,
         narrative=narrative,
+        tooltips_map=tooltips_map,
+        earnings_notes_map=earnings_notes_map,
         tape_items=tape_items,
         fed_funds_str=fed_funds_str,
         rates_tiles=rates_tiles,
@@ -946,11 +953,9 @@ def main():
         week_ahead_calendar=structure_events,
     )
 
-    # Render root index.html (links to archive/index.html)
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(template.render(**base_context, archive_href="archive/index.html"))
 
-    # Render chronological archive file (links to index.html inside archive/)
     archive_file = f"archive/Macro Commentary - {EDITION_DATE}.html"
     with open(archive_file, "w", encoding="utf-8") as f:
         f.write(template.render(**base_context, archive_href="index.html"))
@@ -962,5 +967,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
