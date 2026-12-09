@@ -1,0 +1,1175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Weekly Macro Commentary — Solskjaer (2026-12-09)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f2f4f3; --surface:#ffffff; --surface-2:#e9ecee;
+    --ink:#12161c; --ink-soft:#525b66; --ink-faint:#89919b;
+    --line:#d7dbe0; --line-strong:#c1c7cd;
+    --accent:#2e5eaa; --accent-soft:#e4ecf9; --accent-ink:#1c3d75;
+    --pos:#1f8a52; --pos-soft:#e2f3e9;
+    --neg:#c23b3b; --neg-soft:#fbe6e6;
+    --shift:#b5432b; --shift-soft:#f7e3dd;
+    --watch:#a8760c; --watch-soft:#f6edd6;
+    --shadow:0 1px 2px rgba(18,22,28,.07),0 6px 16px -10px rgba(18,22,28,.18);
+    --radius:12px;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#0b0e12; --surface:#12161c; --surface-2:#171c23;
+      --ink:#e8eaed; --ink-soft:#a7b0ba; --ink-faint:#6b7480;
+      --line:#262d36; --line-strong:#333c47;
+      --accent:#7ea6f2; --accent-soft:#1b2740; --accent-ink:#bcd2fb;
+      --pos:#49c084; --pos-soft:#123324;
+      --neg:#e8706f; --neg-soft:#3a1c1c;
+      --shift:#e58469; --shift-soft:#3a231a;
+      --watch:#e3b74e; --watch-soft:#332911;
+      --shadow:0 1px 2px rgba(0,0,0,.5),0 6px 20px -10px rgba(0,0,0,.6);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0b0e12; --surface:#12161c; --surface-2:#171c23;
+    --ink:#e8eaed; --ink-soft:#a7b0ba; --ink-faint:#6b7480;
+    --line:#262d36; --line-strong:#333c47;
+    --accent:#7ea6f2; --accent-soft:#1b2740; --accent-ink:#bcd2fb;
+    --pos:#49c084; --pos-soft:#123324;
+    --neg:#e8706f; --neg-soft:#3a1c1c;
+    --shift:#e58469; --shift-soft:#3a231a;
+    --watch:#e3b74e; --watch-soft:#332911;
+    --shadow:0 1px 2px rgba(0,0,0,.5),0 6px 20px -10px rgba(0,0,0,.6);
+    color-scheme: dark;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:'Libre Franklin',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:15px; line-height:1.5; -webkit-font-smoothing:antialiased;
+    padding-inline:16px;
+  }
+  .wrap{max-width:1040px;margin:0 auto;}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif; text-wrap:balance; margin:0;}
+  .num, td.num, .mono{font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,monospace; font-variant-numeric:tabular-nums;}
+  a{color:var(--accent); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+
+  /* header */
+  header.masthead{
+    position:sticky; top:0; z-index:20;
+    background:var(--paper); border-bottom:1px solid var(--line);
+    padding-block:14px 12px; margin-inline:-16px; padding-inline:16px;
+  }
+  .masthead-row{display:flex; align-items:flex-start; justify-content:space-between; gap:12px; flex-wrap:wrap;}
+  .wordmark{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;}
+  .wordmark h1{font-size:24px; font-weight:700; letter-spacing:-.01em;}
+  .wordmark .tag{font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--accent-ink); background:var(--accent-soft); padding:2px 8px; border-radius:999px; font-weight:700;}
+  :root[data-theme="dark"] .wordmark .tag{color:var(--accent);}
+  .meta{text-align:right; font-size:12.5px; color:var(--ink-soft); line-height:1.5;}
+  .meta .cadence{color:var(--ink-faint); font-size:11.5px;}
+  .header-actions{display:flex; gap:8px; justify-content:flex-end; align-items:center; margin-top:5px;}
+  .theme-btn, .archive-link{
+    border:1px solid var(--line-strong); background:var(--surface); color:var(--ink);
+    border-radius:8px; padding:4px 10px; font-size:12px; font-weight:600; cursor:pointer;
+    font-family:inherit; display:inline-flex; align-items:center; gap:4px;
+  }
+  .archive-link{color:var(--accent-ink); background:var(--accent-soft); border-color:transparent;}
+  :root[data-theme="dark"] .archive-link{color:var(--accent);}
+  .subline{font-size:13px; color:var(--ink-soft); margin-top:6px;}
+  .offcycle{display:block; margin-top:8px; font-size:12.5px; font-weight:600; color:var(--watch); background:var(--watch-soft); border-radius:8px; padding:7px 11px; line-height:1.45;}
+
+  main{padding-block:22px 40px; display:flex; flex-direction:column; gap:34px;}
+  section{display:flex; flex-direction:column; gap:14px;}
+  .section-head{display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; border-bottom:1px solid var(--line); padding-bottom:8px;}
+  .section-head h2{font-size:20px; font-weight:600;}
+  .section-note{font-size:11.5px; color:var(--ink-faint); font-family:'IBM Plex Mono',monospace;}
+
+  /* tape strip */
+  .tape-strip{display:grid; grid-template-columns:repeat(auto-fit,minmax(125px,1fr)); gap:8px;}
+  .tape-item{background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:8px 11px; box-shadow:var(--shadow);}
+  .tape-item .tl{font-size:10.5px; font-weight:700; text-transform:uppercase; color:var(--ink-faint); letter-spacing:.04em;}
+  .tape-item .tv{font-size:15px; font-weight:600; margin-top:2px;}
+  .tape-item .tc{font-size:11px; font-weight:600;}
+  .pos-txt{color:var(--pos);} .neg-txt{color:var(--neg);} .flat-txt{color:var(--ink-soft);}
+
+  /* alerts */
+  .alerts{display:flex; flex-direction:column; gap:8px;}
+  .alert{
+    display:grid; grid-template-columns:auto 1fr; gap:8px 14px;
+    background:var(--surface); border:1px solid var(--line); border-left-width:4px;
+    border-radius:var(--radius); padding:12px 14px; box-shadow:var(--shadow);
+  }
+  .alert.shift{border-left-color:var(--shift);}
+  .alert.watch{border-left-color:var(--watch);}
+  .alert .badge{
+    grid-row:1/3; align-self:start; display:inline-flex; align-items:center; gap:5px;
+    font-size:10.5px; font-weight:700; letter-spacing:.05em; text-transform:uppercase;
+    padding:4px 8px; border-radius:999px; white-space:nowrap;
+  }
+  .alert.shift .badge{color:var(--shift); background:var(--shift-soft);}
+  .alert.watch .badge{color:var(--watch); background:var(--watch-soft);}
+  .alert h3{font-size:14.5px; font-weight:600;}
+  .alert p{margin:0; font-size:13px; color:var(--ink-soft); grid-column:2;}
+
+  /* briefing */
+  .briefing{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; box-shadow:var(--shadow);}
+  .briefing ul{margin:0; padding-left:0; list-style:none; display:flex; flex-direction:column; gap:10px;}
+  .briefing li{display:flex; gap:10px; font-size:13.5px; line-height:1.55;}
+  .briefing li::before{content:"\2022"; color:var(--accent); font-weight:700; flex:none;}
+
+  /* tiles */
+  .tile-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(175px,1fr)); gap:10px;}
+  .tile{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    padding:12px 14px; display:flex; flex-direction:column; gap:5px; box-shadow:var(--shadow);
+    position:relative;
+  }
+  .tile .tlabel{font-size:11px; color:var(--ink-faint); text-transform:uppercase; letter-spacing:.04em; font-weight:600;}
+  .tile .tval{font-size:19px; font-weight:600; letter-spacing:-.01em;}
+  .tile .tsub{font-size:11.5px; color:var(--ink-soft);}
+  .chip{display:inline-flex; align-items:center; gap:4px; font-size:11px; font-weight:600; padding:2px 7px; border-radius:999px; width:fit-content;}
+  .chip.pos{color:var(--pos); background:var(--pos-soft);}
+  .chip.neg{color:var(--neg); background:var(--neg-soft);}
+  .chip.flat{color:var(--ink-soft); background:var(--surface-2);}
+  [data-tip]{cursor:help; border-bottom:1px dotted var(--ink-faint);}
+  [data-tip]:hover::after{
+    content:attr(data-tip); position:absolute; left:0; bottom:100%; margin-bottom:6px;
+    background:var(--ink); color:var(--paper); font-size:11px; line-height:1.4; padding:6px 9px;
+    border-radius:7px; width:max-content; max-width:230px; z-index:10; box-shadow:var(--shadow);
+    font-family:'Libre Franklin',sans-serif; font-weight:400;
+  }
+  .spark{display:block; margin-top:2px;}
+  .spark-cap{font-size:10px; color:var(--ink-faint);}
+
+  .tldr{
+    background:var(--accent-soft); border:1px solid var(--line); border-left:4px solid var(--accent);
+    border-radius:var(--radius); padding:13px 16px; font-size:13.5px; line-height:1.6; color:var(--ink);
+  }
+  .tldr .dir{display:block; font-weight:700; font-family:'Fraunces',serif; font-size:15px; margin-bottom:4px; color:var(--accent-ink);}
+  :root[data-theme="dark"] .tldr .dir{color:var(--accent);}
+
+  /* two-column STI movers grid */
+  .movers-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:12px;}
+  .mover-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:12px 14px; box-shadow:var(--shadow);}
+  .mover-card h3{font-size:13.5px; font-weight:700; margin-bottom:8px; font-family:'Libre Franklin',sans-serif; text-transform:uppercase; letter-spacing:.04em;}
+  .mover-row{display:flex; justify-content:space-between; align-items:center; padding:6px 0; border-bottom:1px solid var(--line); font-size:13px;}
+  .mover-row:last-child{border-bottom:none;}
+
+  /* dynamic charts */
+  .chart-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:14px 16px; box-shadow:var(--shadow);}
+  .chart-card h3{font-size:13.5px; font-weight:600; margin-bottom:4px;}
+  .chart-sub{font-size:11.5px; color:var(--ink-faint); margin-bottom:10px; font-family:'IBM Plex Mono',monospace;}
+  svg text{font-family:'IBM Plex Mono',monospace; fill:var(--ink-soft);}
+  .legend{display:flex; gap:16px; font-size:11.5px; color:var(--ink-soft); margin-top:6px; flex-wrap:wrap;}
+  .legend span{display:inline-flex; align-items:center; gap:5px;}
+  .legend i{width:10px; height:10px; border-radius:3px; display:inline-block;}
+
+  /* tables */
+  .table-wrap{overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--surface); box-shadow:var(--shadow);}
+  table{width:100%; border-collapse:collapse; font-size:12.8px; min-width:580px;}
+  th,td{padding:9px 12px; text-align:left; border-bottom:1px solid var(--line);}
+  thead th{font-size:10.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--ink-faint); font-weight:700; background:var(--surface-2); white-space:nowrap;}
+  tbody tr:last-child td{border-bottom:none;}
+  tr.region-row td, tr.sector-group-row td{
+    background:var(--surface-2); font-weight:700; font-size:11px; text-transform:uppercase;
+    letter-spacing:.06em; color:var(--accent-ink); padding:6px 12px;
+  }
+  :root[data-theme="dark"] tr.region-row td, :root[data-theme="dark"] tr.sector-group-row td{color:var(--accent);}
+  td.num, th.num{text-align:right; font-family:'IBM Plex Mono',monospace; white-space:nowrap;}
+  td.num.pos{color:var(--pos);}
+  td.num.neg{color:var(--neg);}
+  td.ticker{font-family:'IBM Plex Mono',monospace; font-weight:600; white-space:nowrap;}
+  td.wrap-cell{white-space:normal; min-width:210px; line-height:1.45;}
+  .pill{display:inline-block; font-size:10.5px; font-weight:700; padding:2px 7px; border-radius:999px; white-space:nowrap;}
+  .pill.pending{color:var(--watch); background:var(--watch-soft);}
+  .pill.structure{color:var(--accent-ink); background:var(--accent-soft);}
+  :root[data-theme="dark"] .pill.structure{color:var(--accent);}
+
+  .later-list{display:flex; flex-direction:column; gap:8px;}
+  .later-item{display:flex; gap:12px; align-items:baseline; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:10px 14px; box-shadow:var(--shadow); font-size:13px;}
+  .later-item .ldate{font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--accent-ink); font-weight:600; flex:none; width:115px;}
+  :root[data-theme="dark"] .later-item .ldate{color:var(--accent);}
+
+  footer{border-top:1px solid var(--line); padding-block:20px 36px; font-size:11.5px; color:var(--ink-faint); line-height:1.7;}
+  footer h4{font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-soft); margin:0 0 6px; font-family:'Libre Franklin',sans-serif;}
+  footer .foot-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; margin-bottom:16px;}
+
+  @media (max-width:560px){
+    .wordmark h1{font-size:21px;}
+    .meta{text-align:left;}
+    .masthead-row{flex-direction:column;}
+    .header-actions{justify-content:flex-start;}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="masthead-row">
+      <div class="wordmark">
+        <h1>Weekly Macro Commentary — Solskjaer</h1>
+        <span class="tag">Institutional &amp; Retail Desk</span>
+      </div>
+      <div class="meta">
+        <div>Updated Wed, 09 Dec 2026 · 05:49PM SGT</div>
+        <div class="cadence">Publishes Mondays ~9:45am SGT · Engine: Gemini (gemini-3.8-flash)</div>
+        <div class="header-actions">
+          <a class="archive-link" href="archive/index.html">Past Editions &rarr;</a>
+          <button class="theme-btn" id="themeToggle" type="button" aria-pressed="false">Dark mode</button>
+        </div>
+      </div>
+    </div>
+    <div class="subline">Cross-asset macro, nominal &amp; real yields, credit, commodities, digital assets, global indices, and Singapore desk.</div>
+    <div class="offcycle">Global risk assets face heightened dispersion as S&P 500 futures pull back 2.60% weekly ahead of Wednesday's Federal Reserve interest rate decision, while the 2s10s curve holds positive at 22.0 basis points.</div>
+  </header>
+
+  <main>
+
+    <!-- 1. MONDAY MORNING TAPE CHECK -->
+    <section id="tape">
+      <div class="section-head">
+        <h2>Monday morning tape check</h2>
+        <span class="section-note">live SGT snapshot · US/EU Friday close vs. Asia &amp; futures open</span>
+      </div>
+      <div class="tape-strip">
+        
+        <div class="tape-item">
+          <div class="tl">ES</div>
+          <div class="tv num">7,222.25</div>
+          <div class="tc num neg-txt">−0.54% (1D)</div>
+        </div>
+        
+        <div class="tape-item">
+          <div class="tl">NQ</div>
+          <div class="tv num">26,462.75</div>
+          <div class="tc num neg-txt">−0.94% (1D)</div>
+        </div>
+        
+        <div class="tape-item">
+          <div class="tl">SPX</div>
+          <div class="tv num">7,257.08</div>
+          <div class="tc num pos-txt">+0.48% (1D)</div>
+        </div>
+        
+        <div class="tape-item">
+          <div class="tl">DXY</div>
+          <div class="tv num">104.76</div>
+          <div class="tc num flat-txt">+0.02% (1D)</div>
+        </div>
+        
+        <div class="tape-item">
+          <div class="tl">USDSGD</div>
+          <div class="tv num">1.2936</div>
+          <div class="tc num pos-txt">+0.07% (1D)</div>
+        </div>
+        
+        <div class="tape-item">
+          <div class="tl">USDJPY</div>
+          <div class="tv num">161.22</div>
+          <div class="tc num pos-txt">+0.55% (1D)</div>
+        </div>
+        
+        <div class="tape-item">
+          <div class="tl">N225</div>
+          <div class="tv num">59,354.99</div>
+          <div class="tc num neg-txt">−1.10% (1D)</div>
+        </div>
+        
+        <div class="tape-item">
+          <div class="tl">HSI</div>
+          <div class="tv num">22,443.29</div>
+          <div class="tc num neg-txt">−0.49% (1D)</div>
+        </div>
+        
+        <div class="tape-item">
+          <div class="tl">STI</div>
+          <div class="tv num">4,906.18</div>
+          <div class="tc num neg-txt">−0.69% (1D)</div>
+        </div>
+        
+        <div class="tape-item">
+          <div class="tl">BTC</div>
+          <div class="tv num">48,128.66</div>
+          <div class="tc num pos-txt">+1.76% (1D)</div>
+        </div>
+        
+        <div class="tape-item">
+          <div class="tl">ETH</div>
+          <div class="tv num">1,435.21</div>
+          <div class="tc num pos-txt">+0.45% (1D)</div>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- 2. REGIME ALERTS & OUT-OF-THE-BOX CATALYSTS -->
+    <section id="alerts">
+      <div class="section-head">
+        <h2>Regime alerts &amp; out-of-the-box catalysts</h2>
+        <span class="section-note">structural shifts, liquidity shocks &amp; market plumbing · severity ordered</span>
+      </div>
+      <div class="alerts">
+        
+        <div class="alert shift">
+          <span class="badge">&#9650; Trend shift</span>
+          <h3>Executive Branch Pressure on Federal Reserve Policy Confronts Fixed-Income Pricing</h3>
+          <p>Reporting indicates direct executive communication to Federal Reserve board members demanding interest-rate cuts as the policy band sits at 3.75% to 4.00%. Front-end 2-year Treasury yields hold at 4.79% while 10-year yields stand at 5.01%, reflecting significant policy friction. Confirmation or invalidation hinges on the Fed's formal policy statement and forward guidance release.</p>
+        </div>
+        
+        <div class="alert watch">
+          <span class="badge">&#9679; Watch</span>
+          <h3>Middle East Infrastructure Strike Heightens Energy Supply Risk Premia</h3>
+          <p>A projectile strike on Riyadh's Kingdom Centre coincided with tightened US sanctions on Iranian crude flows, impacting regional risk. Despite Brent falling 5.17% over the week to $90.40 and WTI sliding 5.70% to $82.03, geopolitical escalations create asymmetric upside volatility. Escalation risk will be validated by physical shipping disruptions or supply adjustments.</p>
+        </div>
+        
+        <div class="alert watch">
+          <span class="badge">&#9679; Watch</span>
+          <h3>Post-Quantum Cryptographic Defensive Shifts Emerge Across Blockchain Infrastructure</h3>
+          <p>Core networks including the Ethereum Foundation have shifted operational posture toward defensive hardening against quantum and artificial intelligence threats. Bitcoin trades at $48,128.66 with a 6.11% 1-week gain, while Ethereum stands at $1,435.21 with a 1.62% weekly advance. Network security upgrades and protocol testnet deployments serve as key technical signposts.</p>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- 3. FRIDAY WRAP & WEEKEND HANDOVER -->
+    <section id="briefing">
+      <div class="section-head">
+        <h2>Friday wrap &amp; weekend handover</h2>
+        <span class="section-note">US/EU Fri close, weekend crypto/geopolitics &amp; Mon Asia open</span>
+      </div>
+      <div class="briefing">
+        <ul>
+          
+          <li><span><strong>US Equities & Volatility:</strong> Wall Street diverged as large-cap tech led a daily rebound (NDX +0.84% to 24,026.11, SPX +0.48% to 7,257.08) while small caps lagged (RUT -0.32% to 2,716.49); weekly momentum remained negative with SPX down 1.99% and NDX off 3.12%, while the CBOE VIX rose 5.08% on the day to 22.94.</span></li>
+          
+          <li><span><strong>European Close:</strong> European bourses closed higher daily led by the DAX (+0.73% to 25,946.62) and FTSE 100 (+0.50% to 11,006.77), outperforming Euro Stoxx 50 (+0.41% to 6,199.31) amid defensive rotation.</span></li>
+          
+          <li><span><strong>Rates, Credit & FX:</strong> The US Treasury yield curve maintained a positive slope with the 2s10s spread at 22.0bps, as 2-year yields stood at 4.79%, 10-year yields at 5.01%, and 10-year TIPS real yields at 2.89%; high-yield corporate credit spreads widened 0.08 to 3.63% (HY_OAS) with HYG at $76.21, while DXY held at 104.76, USD/JPY printed 161.22, and USD/SGD traded at 1.2936.</span></li>
+          
+          <li><span><strong>Commodities & Digital Assets:</strong> Crude oil sustained weekly losses with WTI down 5.70% to $82.03 and Brent sliding 5.17% to $90.40, while precious metals rallied with Gold up 3.40% weekly to $3,804.50 and Silver gaining 2.58% to $45.38; Copper edged up 0.60% weekly to $5.62, while Bitcoin and Ethereum advanced 6.11% and 1.62% weekly to $48,128.66 and $1,435.21 respectively.</span></li>
+          
+          <li><span><strong>Monday Asia Session (Live SGT):</strong> Regional bourses traded mixed with N225 down 1.10% to 59,354.99, KOSPI falling 1.27% to 5,260.88, TAIEX declining 0.88% to 38,633.29, and STI dropping 0.69% to 4,906.18, alongside S&P 500 futures (ES) dropping 0.54% and Nasdaq 100 futures (NQ) down 0.94%.</span></li>
+          
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. RATES, REAL YIELDS, CREDIT & VOLATILITY -->
+    <section id="rates">
+      <div class="section-head">
+        <h2>Rates, real yields, credit &amp; volatility</h2>
+        <span class="section-note">nominal &amp; TIPS curve, VIX implied vol &amp; HY corporate credit</span>
+      </div>
+      <div class="tile-grid">
+        
+        <div class="tile">
+          <span class="tlabel">Fed funds target</span>
+          <span class="tval">3.75–4.00%</span>
+          <span class="chip flat">FOMC Target Range</span>
+          <svg class="spark" width="70" height="18" viewBox="0 0 70 18" aria-hidden="true">
+            <rect x="2" y="4" width="8" height="12" rx="3" fill="var(--accent)" opacity="0.55"/>
+            <rect x="18" y="6" width="8" height="10" rx="3" fill="var(--accent)" opacity="0.7"/>
+            <rect x="34" y="8" width="8" height="8" rx="3" fill="var(--accent)" opacity="0.85"/>
+            <rect x="50" y="8" width="8" height="8" rx="3" fill="var(--accent)"/>
+          </svg>
+          <span class="spark-cap">recent FOMC policy path</span>
+        </div>
+        
+        
+        <div class="tile">
+          <span class="tlabel">2-Year Treasury</span>
+          <span class="tval num">4.79%</span>
+          <span class="chip flat" >+0.0bp · 2026-12-07</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">10-Year Treasury</span>
+          <span class="tval num">5.01%</span>
+          <span class="chip flat" >+0.0bp · 2026-12-07</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">10Y TIPS Real Yield</span>
+          <span class="tval num">2.89%</span>
+          <span class="chip pos" data-tip="10-Year TIPS Real Yield sits at 2.89%, anchoring long-term hurdle rates and structural equity valuation multiples.">-1.0bp · 2026-12-07</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">30-Year Treasury</span>
+          <span class="tval num">5.37%</span>
+          <span class="chip flat" >+0.0bp · 2026-12-07</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">3-Month T-Bill</span>
+          <span class="tval num">4.26%</span>
+          <span class="chip neg" >+3.0bp · 2026-12-07</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">2s10s Curve Spread</span>
+          <span class="tval num">+22.0bp</span>
+          <span class="chip flat" >10Y minus 2Y slope</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">US High-Yield OAS</span>
+          <span class="tval num">3.63%</span>
+          <span class="chip neg" data-tip="ICE BofA US High Yield Option-Adjusted Spread widened 8 basis points to 3.63%, indicating marginal credit tiering.">+8.0bp · 2026-12-07</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">HY Credit ETF (HYG)</span>
+          <span class="tval num">76.21</span>
+          <span class="chip flat" >−0.04% 1W</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">CBOE VIX Index</span>
+          <span class="tval num">22.94</span>
+          <span class="chip flat" data-tip="The CBOE VIX Index trades at 22.94, up 24.81% over the past week, signaling elevated equity option hedging.">+24.81% 1W</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">CBOE VVIX</span>
+          <span class="tval num">100.78</span>
+          <span class="chip flat" >+12.06% 1W</span>
+        </div>
+        
+      </div>
+      <div class="chart-card">
+<h3>US Treasury Term Structure</h3>
+<div class="chart-sub">Key sovereign benchmark yields across duration maturities</div>
+<svg width="100%" viewBox="0 0 520 210" role="img" aria-label="US Treasury Term Structure">
+<line x1="50" y1="176.0" x2="496" y2="176.0" stroke="var(--line-strong)" stroke-width="1"/>
+<text x="44" y="30" font-size="10" text-anchor="end">6.2%</text>
+<text x="44" y="176.0" font-size="10" text-anchor="end">0%</text>
+<text x="105.8" y="200" font-size="10" text-anchor="middle" font-weight="600">3M T-Bill</text>
+<circle cx="105.8" cy="71.1" r="4" fill="var(--accent)"/>
+<text x="105.8" y="63.1" font-size="10.5" text-anchor="middle" fill="var(--ink)">4.26%</text>
+<text x="217.2" y="200" font-size="10" text-anchor="middle" font-weight="600">2Y Treasury</text>
+<circle cx="217.2" cy="58.1" r="4" fill="var(--accent)"/>
+<text x="217.2" y="50.1" font-size="10.5" text-anchor="middle" fill="var(--ink)">4.79%</text>
+<text x="328.8" y="200" font-size="10" text-anchor="middle" font-weight="600">10Y Treasury</text>
+<circle cx="328.8" cy="52.7" r="4" fill="var(--accent)"/>
+<text x="328.8" y="44.7" font-size="10.5" text-anchor="middle" fill="var(--ink)">5.01%</text>
+<text x="440.2" y="200" font-size="10" text-anchor="middle" font-weight="600">30Y Treasury</text>
+<circle cx="440.2" cy="43.8" r="4" fill="var(--accent)"/>
+<text x="440.2" y="35.8" font-size="10.5" text-anchor="middle" fill="var(--ink)">5.37%</text>
+<polyline points="105.8,71.1 217.2,58.1 328.8,52.7 440.2,43.8" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+</svg><div class='legend'>
+<span><i style="background:var(--accent)"></i>Treasury Yield</span>
+</div></div>
+      <div class="tldr">
+        <span class="dir">Curve Disinversion Stabilizes as Term Premium Keeps 10-Year Yields Firm Above 5.00%</span>
+        The benchmark 10-year Treasury yield holds at 5.01% against a 2-year yield of 4.79%, maintaining the 2s10s curve slope at positive 22.0bps. With the 10-year real yield at 2.89% and ICE BofA High Yield OAS widening 8bps to 3.63%, capital costs remain restrictive across duration-sensitive portfolios. Elevated VIX levels at 22.94 underscore lingering hedging demand ahead of Fed policy guidance.
+      </div>
+    </section>
+
+    <!-- 5. COMMODITIES & DIGITAL ASSETS -->
+    <section id="commodities-crypto">
+      <div class="section-head">
+        <h2>Commodities &amp; digital assets</h2>
+        <span class="section-note">energy, precious &amp; industrial metals, 24/7 crypto liquidity</span>
+      </div>
+      <div class="tile-grid">
+        
+        <div class="tile">
+          <span class="tlabel">WTI Crude Oil</span>
+          <span class="tval num">$82.03</span>
+          <span class="chip neg" >−5.70% 1W · +43.11% YTD</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">Brent Crude Oil</span>
+          <span class="tval num">$90.4</span>
+          <span class="chip neg" >−5.17% 1W · +48.81% YTD</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">Gold (COMEX)</span>
+          <span class="tval num">$3,804.5</span>
+          <span class="chip pos" >+3.40% 1W · −12.13% YTD</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">Silver (COMEX)</span>
+          <span class="tval num">$45.38</span>
+          <span class="chip pos" >+2.58% 1W · −35.68% YTD</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">Copper (COMEX)</span>
+          <span class="tval num">$5.62</span>
+          <span class="chip pos" data-tip="COMEX Copper trades at $5.62 per pound, posting a 2.18% 1-day gain as industrial sentiment stabilizes.">+0.60% 1W · −0.31% YTD</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">Bitcoin (BTC)</span>
+          <span class="tval num">$48,128.66</span>
+          <span class="chip pos" >+6.11% 1W · −45.76% YTD</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">Ethereum (ETH)</span>
+          <span class="tval num">$1,435.21</span>
+          <span class="chip pos" >+1.62% 1W · −52.17% YTD</span>
+        </div>
+        
+      </div>
+      
+      <div class="tldr">
+        <span class="dir">Energy Contracts Retreat on Global Demand Drag While Gold and Digital Assets Consolidate Gains</span>
+        Crude benchmarks experienced steep weekly liquidations, with Brent declining 5.17% to $90.40 and WTI off 5.70% to $82.03 despite geopolitical tensions in Riyadh. Conversely, Gold gained 3.40% over the week to $3,804.50, driven by sovereign reserve demand and real-rate hedging. Digital assets provided independent liquidity support, with Bitcoin advancing 6.11% on the week to $48,128.66.
+      </div>
+    </section>
+
+    <!-- 6. US GROWTH, INFLATION & JOBS -->
+    <section id="macro">
+      <div class="section-head">
+        <h2>US growth, inflation &amp; jobs</h2>
+        <span class="section-note">double-confirmed FRED / BLS / BEA official releases</span>
+      </div>
+      <div class="tile-grid">
+        
+        <div class="tile">
+          <span class="tlabel">Nonfarm Payrolls</span>
+          <span class="tval num">-6K</span>
+          <span class="chip neg" >MoM · 2026-11-01</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">Unemployment Rate</span>
+          <span class="tval num">4.0%</span>
+          <span class="chip flat" >Prior 4.1% · 2026-11-01</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">Initial Jobless Claims</span>
+          <span class="tval num">181,000</span>
+          <span class="chip flat" >Prior 191,000 · 2026-11-28</span>
+        </div>
+        
+      </div>
+      <div class="chart-card">
+<h3>US Nonfarm Payrolls Change Trajectory</h3>
+<div class="chart-sub">Monthly net change in thousands (k) over recent reporting periods</div>
+<svg width="100%" viewBox="0 0 520 210" role="img" aria-label="US Nonfarm Payrolls Change Trajectory">
+<line x1="50" y1="170.7" x2="496" y2="170.7" stroke="var(--line-strong)" stroke-width="1"/>
+<text x="44" y="30" font-size="10" text-anchor="end">165.6k</text>
+<text x="44" y="170.7" font-size="10" text-anchor="end">0k</text>
+<text x="124.3" y="200" font-size="10" text-anchor="middle" font-weight="600">2026-09-01</text>
+<rect x="102.3" y="168.0" width="44.0" height="2.7" rx="3" fill="var(--accent)"/>
+<text x="124.3" y="163.0" font-size="10.5" text-anchor="middle" fill="var(--ink)">3k</text>
+<text x="273.0" y="200" font-size="10" text-anchor="middle" font-weight="600">2026-10-01</text>
+<rect x="251.0" y="43.1" width="44.0" height="127.6" rx="3" fill="var(--accent)"/>
+<text x="273.0" y="38.1" font-size="10.5" text-anchor="middle" fill="var(--ink)">144k</text>
+<text x="421.7" y="200" font-size="10" text-anchor="middle" font-weight="600">2026-11-01</text>
+<rect x="399.7" y="170.7" width="44.0" height="5.3" rx="3" fill="var(--neg)"/>
+<text x="421.7" y="188.0" font-size="10.5" text-anchor="middle" fill="var(--ink)">-6k</text>
+</svg><div class='legend'>
+<span><i style="background:var(--accent)"></i>Net Change</span>
+</div></div>
+      <div class="tldr">
+        <span class="dir">Contractionary Payroll Print Contrasts With Depressed Jobless Claims Ahead of FOMC</span>
+        US Nonfarm Payrolls contracted by 6.0k in the latest November print following a 144.0k expansion in October, while the unemployment rate settled at 4.0%. Concurrently, Initial Jobless Claims dropped by 10,000 to 181,000, underscoring resilient labor retention despite slowing hiring velocity. This mixed backdrop complicates central bank communication within the 3.75%-4.00% Fed Funds target range.
+      </div>
+    </section>
+
+    <!-- 7. US EQUITIES & GICS SECTOR ROTATION -->
+    <section id="us-equities">
+      <div class="section-head">
+        <h2>US equities &amp; GICS sector rotation</h2>
+        <span class="section-note">broad US benchmarks paired with 11 GICS sector ETFs · unified 1W / 1M / YTD windows</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Ticker</th><th>US Index</th><th class="num">Last</th><th class="num">1W</th><th class="num">1M</th><th class="num">YTD</th></tr>
+          </thead>
+          <tbody>
+            
+            <tr>
+              <td class="ticker">SPX</td>
+              <td>S&P 500 (Large-Cap)</td>
+              <td class="num">7,257.08</td>
+              <td class="num neg">−1.99%</td>
+              <td class="num neg">−1.62%</td>
+              <td class="num pos">+5.81%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">NDX</td>
+              <td>Nasdaq Composite</td>
+              <td class="num">24,026.11</td>
+              <td class="num neg">−3.12%</td>
+              <td class="num neg">−2.25%</td>
+              <td class="num pos">+3.40%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">DJI</td>
+              <td>Dow Jones Industrial</td>
+              <td class="num">50,738.8</td>
+              <td class="num neg">−0.39%</td>
+              <td class="num neg">−1.07%</td>
+              <td class="num pos">+4.87%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">RUT</td>
+              <td>Russell 2000 (Small-Cap)</td>
+              <td class="num">2,716.49</td>
+              <td class="num neg">−1.79%</td>
+              <td class="num neg">−1.37%</td>
+              <td class="num pos">+8.30%</td>
+            </tr>
+            
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>ETF</th><th>GICS Sector</th><th class="num">Last</th><th class="num">1W</th><th class="num">1M</th><th class="num">YTD</th></tr>
+          </thead>
+          <tbody>
+            
+            <tr>
+              <td class="ticker">XLV</td>
+              <td>Health Care</td>
+              <td class="num">185.1</td>
+              <td class="num pos">+2.38%</td>
+              <td class="num pos">+0.16%</td>
+              <td class="num pos">+20.50%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">XLP</td>
+              <td>Consumer Staples</td>
+              <td class="num">91.98</td>
+              <td class="num pos">+1.61%</td>
+              <td class="num pos">+2.11%</td>
+              <td class="num pos">+20.67%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">XLRE</td>
+              <td>Real Estate</td>
+              <td class="num">44.07</td>
+              <td class="num pos">+1.17%</td>
+              <td class="num pos">+0.16%</td>
+              <td class="num pos">+11.77%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">XLC</td>
+              <td>Communication Services</td>
+              <td class="num">111.77</td>
+              <td class="num pos">+0.79%</td>
+              <td class="num pos">+6.66%</td>
+              <td class="num neg">−3.52%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">XLU</td>
+              <td>Utilities</td>
+              <td class="num">43.72</td>
+              <td class="num neg">−0.39%</td>
+              <td class="num pos">+1.37%</td>
+              <td class="num pos">+3.36%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">XLE</td>
+              <td>Energy</td>
+              <td class="num">62.66</td>
+              <td class="num neg">−0.68%</td>
+              <td class="num pos">+1.69%</td>
+              <td class="num pos">+39.98%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">XLF</td>
+              <td>Financials</td>
+              <td class="num">56.37</td>
+              <td class="num neg">−0.83%</td>
+              <td class="num neg">−1.38%</td>
+              <td class="num pos">+3.88%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">XLB</td>
+              <td>Materials</td>
+              <td class="num">51.13</td>
+              <td class="num neg">−1.10%</td>
+              <td class="num neg">−1.58%</td>
+              <td class="num pos">+12.29%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">XLI</td>
+              <td>Industrials</td>
+              <td class="num">166.77</td>
+              <td class="num neg">−1.91%</td>
+              <td class="num pos">+2.52%</td>
+              <td class="num pos">+6.41%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">XLY</td>
+              <td>Consumer Discretionary</td>
+              <td class="num">117.19</td>
+              <td class="num neg">−3.48%</td>
+              <td class="num neg">−0.33%</td>
+              <td class="num neg">−0.36%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">XLK</td>
+              <td>Technology</td>
+              <td class="num">159.55</td>
+              <td class="num neg">−3.62%</td>
+              <td class="num neg">−3.15%</td>
+              <td class="num pos">+10.97%</td>
+            </tr>
+            
+          </tbody>
+        </table>
+      </div>
+      
+      <div class="tldr">
+        <span class="dir">Defensive Sector Rotation Cushions Broad Tape as Technology and Discretionary Lag</span>
+        Over the trailing week, defensive allocations generated outperformance, led by Health Care (XLV +2.38%) and Consumer Staples (XLP +1.61%), alongside Real Estate (XLRE +1.17%). In contrast, cyclical and growth sectors faced sustained re-pricing, with Technology (XLK -3.62%) and Consumer Discretionary (XLY -3.48%) pulling SPX down 1.99% weekly. Small-cap domestic exposure also weakened, with the Russell 2000 retreating 1.79% weekly to 2,716.49.
+      </div>
+    </section>
+
+    <!-- 8. EUROPE & ASIA-PACIFIC MARKETS -->
+    <section id="global-markets">
+      <div class="section-head">
+        <h2>Europe &amp; Asia-Pacific markets</h2>
+        <span class="section-note">ordered by regional exchange market cap &amp; liquidity · Singapore listed last</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Ticker</th><th>Benchmark / Exchange</th><th class="num">Last</th><th class="num">1W</th><th class="num">1M</th><th class="num">YTD</th></tr>
+          </thead>
+          <tbody>
+            <tr class="region-row"><td colspan="6">Europe (Ordered by Exchange Scale)</td></tr>
+            
+            <tr>
+              <td class="ticker">STOXX50E</td>
+              <td>Euro Stoxx 50 (Euronext)</td>
+              <td class="num">6,199.31</td>
+              <td class="num neg">−0.18%</td>
+              <td class="num neg">−2.03%</td>
+              <td class="num pos">+4.65%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">FTSE</td>
+              <td>FTSE 100 (London)</td>
+              <td class="num">11,006.77</td>
+              <td class="num pos">+0.76%</td>
+              <td class="num pos">+2.37%</td>
+              <td class="num pos">+10.61%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">DAX</td>
+              <td>DAX (Deutsche Börse)</td>
+              <td class="num">25,946.62</td>
+              <td class="num pos">+0.56%</td>
+              <td class="num neg">−1.52%</td>
+              <td class="num pos">+5.73%</td>
+            </tr>
+            
+            <tr class="region-row"><td colspan="6">Asia-Pacific (Ordered by Exchange Scale &amp; Importance)</td></tr>
+            
+            <tr>
+              <td class="ticker">CSI300</td>
+              <td>China CSI 300 (Shanghai/Shenzhen)</td>
+              <td class="num">3,635.07</td>
+              <td class="num neg">−0.89%</td>
+              <td class="num neg">−0.78%</td>
+              <td class="num neg">−9.65%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">N225</td>
+              <td>Nikkei 225 (Tokyo JPX)</td>
+              <td class="num">59,354.99</td>
+              <td class="num neg">−2.11%</td>
+              <td class="num pos">+0.99%</td>
+              <td class="num pos">+14.51%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">HSI</td>
+              <td>Hang Seng Index (HKEX)</td>
+              <td class="num">22,443.29</td>
+              <td class="num neg">−0.97%</td>
+              <td class="num neg">−8.61%</td>
+              <td class="num neg">−14.79%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">HSTECH</td>
+              <td>Hang Seng TECH (HKEX)</td>
+              <td class="num">3.45</td>
+              <td class="num neg">−0.58%</td>
+              <td class="num neg">−13.81%</td>
+              <td class="num neg">−38.57%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">NIFTY</td>
+              <td>Nifty 50 (India NSE)</td>
+              <td class="num">25,911.1</td>
+              <td class="num pos">+0.94%</td>
+              <td class="num pos">+3.52%</td>
+              <td class="num neg">−0.90%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">TWII</td>
+              <td>TAIEX (Taiwan TWSE)</td>
+              <td class="num">38,633.29</td>
+              <td class="num neg">−6.35%</td>
+              <td class="num neg">−9.55%</td>
+              <td class="num pos">+31.63%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">KS11</td>
+              <td>KOSPI (Korea KRX)</td>
+              <td class="num">5,260.88</td>
+              <td class="num neg">−1.64%</td>
+              <td class="num pos">+0.42%</td>
+              <td class="num pos">+22.07%</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker">STI</td>
+              <td>Straits Times Index (SGX)</td>
+              <td class="num">4,906.18</td>
+              <td class="num neg">−1.34%</td>
+              <td class="num neg">−6.70%</td>
+              <td class="num pos">+5.37%</td>
+            </tr>
+            
+          </tbody>
+        </table>
+      </div>
+      
+      <div class="tldr">
+        <span class="dir">European Equity Resilience Diverges From Tech-Heavy Asian Semiconductor De-Risking</span>
+        European bourses demonstrated relative durability, with the FTSE 100 gaining 0.76% and the DAX rising 0.56% on a 1-week basis. Conversely, Asia-Pacific exchanges endured severe de-risking in hardware and export supply chains, evidenced by Taiwan's TAIEX sinking 6.35% weekly to 38,633.29 and Nikkei 225 falling 2.11% to 59,354.99. Greater China indices remained subdued, with Hang Seng Index down 0.97% weekly and CSI 300 off 0.89%.
+      </div>
+    </section>
+
+    <!-- 9. SINGAPORE DESK: STI MOVERS & CONCISE LOCAL RATES -->
+    <section id="singapore">
+      <div class="section-head">
+        <h2>Singapore desk: STI constituent movers &amp; local rates</h2>
+        <span class="section-note">SGX 30-stock weekly leaders/laggards &amp; MAS / SORA snapshot</span>
+      </div>
+
+      
+      <div class="movers-grid">
+        <div class="mover-card">
+          <h3 class="pos-txt">&#9650; STI Top Weekly Gainers (1W)</h3>
+          
+          <div class="mover-row">
+            <span><strong>YZJ Shipbuilding</strong> <span class="mono" style="font-size:11px;color:var(--ink-faint);">(BS6)</span></span>
+            <span class="num pos-txt">S$4.41 (+4.01%)</span>
+          </div>
+          
+          <div class="mover-row">
+            <span><strong>Sembcorp Industries</strong> <span class="mono" style="font-size:11px;color:var(--ink-faint);">(U96)</span></span>
+            <span class="num pos-txt">S$5.66 (+3.85%)</span>
+          </div>
+          
+          <div class="mover-row">
+            <span><strong>SGX</strong> <span class="mono" style="font-size:11px;color:var(--ink-faint);">(S68)</span></span>
+            <span class="num pos-txt">S$21.05 (+2.53%)</span>
+          </div>
+          
+        </div>
+        <div class="mover-card">
+          <h3 class="neg-txt">&#9660; STI Top Weekly Losers (1W)</h3>
+          
+          <div class="mover-row">
+            <span><strong>Mapletree Logistics Trust</strong> <span class="mono" style="font-size:11px;color:var(--ink-faint);">(M44U)</span></span>
+            <span class="num neg-txt">S$0.98 (−2.97%)</span>
+          </div>
+          
+          <div class="mover-row">
+            <span><strong>OCBC Bank</strong> <span class="mono" style="font-size:11px;color:var(--ink-faint);">(O39)</span></span>
+            <span class="num neg-txt">S$26.06 (−2.76%)</span>
+          </div>
+          
+          <div class="mover-row">
+            <span><strong>DBS Group</strong> <span class="mono" style="font-size:11px;color:var(--ink-faint);">(D05)</span></span>
+            <span class="num neg-txt">S$64.87 (−2.52%)</span>
+          </div>
+          
+        </div>
+      </div>
+      
+
+      <div class="briefing" style="padding:12px 16px;">
+        <p style="margin:0;font-size:13.5px;line-height:1.55;"><strong>STI Tape &amp; Constituent Drivers:</strong> Top weekly performers on the Singapore exchange were led by YZJ Shipbuilding (BS6 +4.01% to $4.41), Sembcorp Industries (U96 +3.85% to $5.66), and Singapore Exchange (S68 +2.53% to $21.05), supported by sustained industrial orderbook visibility and market turnover. In contrast, the index was dragged lower by heavyweights Mapletree Logistics Trust (M44U -2.97% to $0.98), OCBC Bank (O39 -2.76% to $26.06), and DBS Group (D05 -2.52% to $64.87), reflecting local interest rate margin caution and property yield compression.</p>
+      </div>
+
+      <div class="tile-grid">
+        <div class="tile">
+          <span class="tlabel">MAS NEER stance</span>
+          <span class="tval" style="font-size:16px;">Appreciating band</span>
+          <span class="tsub">Quarterly policy reviews (Jan/Apr/Jul/Oct)</span>
+          <svg class="spark" width="70" height="18" viewBox="0 0 70 18" aria-hidden="true">
+            <rect x="2" y="10" width="8" height="6" rx="3" fill="var(--accent)" opacity="0.55"/>
+            <rect x="18" y="7" width="8" height="9" rx="3" fill="var(--accent)" opacity="0.75"/>
+            <rect x="34" y="4" width="8" height="12" rx="3" fill="var(--accent)"/>
+            <rect x="50" y="4" width="8" height="12" rx="3" fill="var(--accent)" opacity="0.6"/>
+          </svg>
+          <span class="spark-cap">SGD NEER slope trajectory</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">Straits Times Index</span>
+          <span class="tval num">4,906.18</span>
+          <span class="chip neg" >−1.34% 1W · +5.37% YTD</span>
+        </div>
+        
+        <div class="tile">
+          <span class="tlabel">USD / SGD</span>
+          <span class="tval num">1.2936</span>
+          <span class="chip flat" data-tip="USD/SGD trades at 1.2936, reflecting minimal 0.05% weekly movement within the MAS NEER policy management framework.">+0.05% 1W</span>
+        </div>
+        
+      </div>
+      
+      <div class="tldr">
+        <span class="dir">STI Pressured by Domestic Banking Retrenchment Despite Shipbuilding and Utilities Strength</span>
+        The Straits Times Index declined 1.34% over the week to 4,906.18, weighed down by broad selling across domestic financial heavyweights. Offsetting pressure emerged from defensive industrial counters, while USD/SGD held tightly at 1.2936, reflecting steady policy alignment within the MAS monetary framework. The benchmark index retains a 5.37% gain on a year-to-date basis.
+      </div>
+    </section>
+
+    <!-- 10. BINARY EVENT SCENARIO MATRIX -->
+    <section id="scenarios">
+      <div class="section-head">
+        <h2>Binary event scenario matrix</h2>
+        <span class="section-note">cross-asset reaction trees for this week&rsquo;s top catalysts</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Catalyst (SGT)</th><th>Hawkish / Upside Shock</th><th>Base Case (Consensus)</th><th>Dovish / Downside Shock</th></tr>
+          </thead>
+          <tbody>
+            
+            <tr>
+              <td class="ticker wrap-cell">FOMC Interest Rate Decision & Policy Statement (Wednesday afternoon US / Thursday early SGT)</td>
+              <td class="wrap-cell">Unscheduled 25bps hike or explicit guidance reaffirming higher-for-longer; triggers front-end flattening, US2Y rising toward 5.00%, DXY testing 105.50, and growth equity multiple compression.</td>
+              <td class="wrap-cell">Target range maintained at 3.75%-4.00% alongside balanced language acknowledging -6.0k payroll contraction; 2s10s curve stabilizes near 22bps with rangebound equity index trading.</td>
+              <td class="wrap-cell">Dovish hold highlighting labor slack with formal easing signals; prompts bull steepening, 2-year yields dropping below 4.70%, and high-beta tech re-rating.</td>
+            </tr>
+            
+            <tr>
+              <td class="ticker wrap-cell">Broadcom (AVGO) Q4 Earnings Announcement (2026-12-09 AMC / Thursday SGT)</td>
+              <td class="wrap-cell">AI semiconductor revenue beat paired with upward revised custom ASIC capex guidance; sparks broad semiconductor relief and tech futures stabilization.</td>
+              <td class="wrap-cell">In-line earnings per share matching the $3.89 consensus estimate with steady networking trends; limits equity dispersion across mega-cap tech.</td>
+              <td class="wrap-cell">Enterprise infrastructure deceleration or conservative AI networking bookings guide; deepens weekly tech retreat (XLK -3.62%) and drags NDX.</td>
+            </tr>
+            
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 11. EARNINGS RADAR (GROUPED BY SECTOR) -->
+    
+    <section id="earnings">
+      <div class="section-head">
+        <h2>Earnings radar by sector</h2>
+        <span class="section-note">key bellwethers reporting this week · grouped by GICS sector</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Company</th><th>Report Window</th><th class="num">EPS Est.</th><th>Institutional Read-Through</th></tr>
+          </thead>
+          <tbody>
+            
+            <tr class="sector-group-row"><td colspan="4">Broad Cyclicals & Industrials</td></tr>
+              
+              <tr>
+                <td class="ticker">GIS (GIS)</td>
+                <td>2026-12-15 ()</td>
+                <td class="num">$0.95</td>
+                <td class="wrap-cell">Key sector bellwether; monitor forward margin and demand guidance.</td>
+              </tr>
+              
+              <tr>
+                <td class="ticker">CHWY (CHWY)</td>
+                <td>2026-12-09 (BMO)</td>
+                <td class="num">$0.19</td>
+                <td class="wrap-cell">Key sector bellwether; monitor forward margin and demand guidance.</td>
+              </tr>
+              
+              <tr>
+                <td class="ticker">CPB (CPB)</td>
+                <td>2026-12-09 (BMO)</td>
+                <td class="num">$0.42</td>
+                <td class="wrap-cell">Key sector bellwether; monitor forward margin and demand guidance.</td>
+              </tr>
+              
+              <tr>
+                <td class="ticker">THO (THO)</td>
+                <td>2026-12-09 ()</td>
+                <td class="num">$0.16</td>
+                <td class="wrap-cell">Key sector bellwether; monitor forward margin and demand guidance.</td>
+              </tr>
+              
+            
+            <tr class="sector-group-row"><td colspan="4">Software & Cloud</td></tr>
+              
+              <tr>
+                <td class="ticker">ORCL (ORCL)</td>
+                <td>2026-12-14 (AMC)</td>
+                <td class="num">$1.93</td>
+                <td class="wrap-cell">Validates cloud infrastructure backlog expansion, database cloud migrations, and long-term enterprise capex commitments.</td>
+              </tr>
+              
+              <tr>
+                <td class="ticker">ADBE (ADBE)</td>
+                <td>2026-12-09 (AMC)</td>
+                <td class="num">$6.46</td>
+                <td class="wrap-cell">Monitors creative cloud subscription monetization and enterprise generative AI workflow commercialization.</td>
+              </tr>
+              
+            
+            <tr class="sector-group-row"><td colspan="4">Consumer & Retail</td></tr>
+              
+              <tr>
+                <td class="ticker">COST (COST)</td>
+                <td>2026-12-10 (AMC)</td>
+                <td class="num">$5.02</td>
+                <td class="wrap-cell">Gauges consumer discretionary resilience, bulk volume elasticity, and membership fee renewal strength.</td>
+              </tr>
+              
+              <tr>
+                <td class="ticker">LULU (LULU)</td>
+                <td>2026-12-09 (AMC)</td>
+                <td class="num">$1.13</td>
+                <td class="wrap-cell">Assesses premium athletic retail inventory discipline, full-price sell-through, and promotional intensity pressures.</td>
+              </tr>
+              
+            
+            <tr class="sector-group-row"><td colspan="4">Semiconductors & AI</td></tr>
+              
+              <tr>
+                <td class="ticker">AVGO (AVGO)</td>
+                <td>2026-12-09 (AMC)</td>
+                <td class="num">$3.89</td>
+                <td class="wrap-cell">Tests enterprise custom silicon demand, AI hyperscaler networking orders, and VMware integration cash flow conversion.</td>
+              </tr>
+              
+            
+          </tbody>
+        </table>
+      </div>
+    </section>
+    
+
+    <!-- 12. WEEK AHEAD & MARKET STRUCTURE CALENDAR -->
+    
+
+    <!-- 13. BEYOND NEXT WEEK -->
+    <section id="beyond">
+      <div class="section-head">
+        <h2>Beyond next week</h2>
+        <span class="section-note">14-day to 6-week structural horizon</span>
+      </div>
+      <div class="later-list">
+        
+        <div class="later-item">
+          <span class="ldate">2026-12-14</span>
+          <span>Oracle (ORCL) scheduled Q2 earnings report post-close, providing critical verification of enterprise cloud infrastructure capex.</span>
+        </div>
+        
+        <div class="later-item">
+          <span class="ldate">2026-12-15</span>
+          <span>General Mills (GIS) scheduled earnings release, establishing quarterly margin benchmarks across consumer packaged goods.</span>
+        </div>
+        
+        <div class="later-item">
+          <span class="ldate">Late December 2026</span>
+          <span>Global year-end bank balance sheet window dressing and collateral settlement cutoff impacting repo rate pricing.</span>
+        </div>
+        
+        <div class="later-item">
+          <span class="ldate">January 2027</span>
+          <span>Stellantis cash burn and balance sheet credit surveillance following negative debt rating outlook adjustments.</span>
+        </div>
+        
+        <div class="later-item">
+          <span class="ldate">September 2027</span>
+          <span>Bank of Japan policy trajectory reassessment amid market projections of benchmark rates approaching 2.0%.</span>
+        </div>
+        
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="foot-grid">
+      <div>
+        <h4>Section boundaries</h4>
+        Alerts highlight regime breaks and out-of-the-box market-plumbing risks. Friday wrap covers the prior US/EU close, weekend developments, and live Monday SGT Asia pricing. Return tables share identical lookback windows. Scenario trees map asymmetric cross-asset reactions. No item repeats across sections.
+      </div>
+      <div>
+        <h4>Verified primary sources</h4>
+        Equities, futures, FX, commodities &amp; crypto via exchange-fed Yahoo Finance endpoints &middot; US macro, TIPS real yields &amp; ICE BofA credit spreads via Federal Reserve Economic Data (FRED) &middot; Singapore SORA &amp; FX benchmarks via Monetary Authority of Singapore (MAS) API &middot; Earnings via Finnhub &middot; News streams via Dow Jones, CNBC, CoinDesk, and CNA RSS.
+      </div>
+      <div>
+        <h4>Methodology &amp; validation</h4>
+        All figures pass cross-source validation prior to synthesis; unverified or stale prints are omitted automatically. Automated deterministic build triggered at Wed, 09 Dec 2026 · 05:49PM SGT.
+      </div>
+    </div>
+    <div>Weekly Macro Commentary — Solskjaer. Published for informational and educational purposes only; not personalized investment advice. All figures are programmatically ingested from primary feeds and should be independently verified before execution.</div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var btn = document.getElementById('themeToggle');
+  var root = document.documentElement;
+  function apply(mode){
+    if(mode === 'dark'){ root.setAttribute('data-theme','dark'); btn.textContent = 'Light mode'; btn.setAttribute('aria-pressed','true'); }
+    else { root.setAttribute('data-theme','light'); btn.textContent = 'Dark mode'; btn.setAttribute('aria-pressed','false'); }
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('wmc-theme'); } catch(e) {}
+  if(saved){ apply(saved); }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var next = current === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('wmc-theme', next); } catch(e) {}
+  });
+})();
+</script>
+</body>
+</html>

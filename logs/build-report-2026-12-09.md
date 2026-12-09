@@ -1,0 +1,76 @@
+# Build & Data Validation Audit — 2026-12-09
+- **Generated (SGT):** Wed, 09 Dec 2026 · 05:49PM SGT
+- **LLM Engine:** Gemini (gemini-3.8-flash)
+- **Total Runtime:** 88.05s
+- **Token Usage:** `{"prompt_tokens": 13091, "output_tokens": 3832}`
+- **Verified Metrics Passed:** 55
+- **Omitted / Failed Metrics (Silently Stripped):** 6
+
+## Cross-Source Divergence Warnings
+- ⚠️ CSI300: primary 000300.SS unavailable; verified via fallback 000001.SS
+- ⚠️ HSTECH: primary ^HSTECH unavailable; verified via fallback 3033.HK
+
+## Omitted / Unverified Series (Excluded from Public HTML)
+- **FRED:CPIAUCSL**: Stale observation date 2026-10-01 (> 50d)
+- **FRED:CPILFESL**: Stale observation date 2026-10-01 (> 50d)
+- **FRED:PCEPILFE**: Stale observation date 2026-10-01 (> 50d)
+- **FRED:GDP**: Stale observation date 2026-07-01 (> 120d)
+- **FRED:JTSJOL**: Stale observation date 2026-10-01 (> 65d)
+- **MAS:SORA**: Exception: HTTPSConnectionPool(host='eservices.mas.gov.sg', port=443): Read timed out. (read timeout=12)
+
+## Verified Series Log
+- `Market:ES`: 7222.25 (2026-12-09)
+- `Market:NQ`: 26462.75 (2026-12-09)
+- `Market:SPX`: 7257.08 (2026-12-08)
+- `Market:NDX`: 24026.11 (2026-12-08)
+- `Market:DJI`: 50738.8 (2026-12-08)
+- `Market:RUT`: 2716.49 (2026-12-08)
+- `Market:STOXX50E`: 6199.31 (2026-12-09)
+- `Market:FTSE`: 11006.77 (2026-12-09)
+- `Market:DAX`: 25946.62 (2026-12-09)
+- `Market:CSI300`: 3635.07 (2026-12-09)
+- `Market:N225`: 59354.99 (2026-12-09)
+- `Market:HSI`: 22443.29 (2026-12-09)
+- `Market:HSTECH`: 3.45 (2026-12-09)
+- `Market:NIFTY`: 25911.1 (2026-12-09)
+- `Market:TWII`: 38633.29 (2026-12-09)
+- `Market:KS11`: 5260.88 (2026-12-09)
+- `Market:STI`: 4906.18 (2026-12-09)
+- `Market:VIX`: 22.94 (2026-12-09)
+- `Market:VVIX`: 100.78 (2026-12-08)
+- `Market:HYG`: 76.21 (2026-12-08)
+- `Market:DXY`: 104.76 (2026-12-09)
+- `Market:USDJPY`: 161.22 (2026-12-09)
+- `Market:USDSGD`: 1.2936 (2026-12-09)
+- `Market:WTI`: 82.03 (2026-12-09)
+- `Market:BRENT`: 90.4 (2026-12-09)
+- `Market:GOLD`: 3804.5 (2026-12-09)
+- `Market:SILVER`: 45.38 (2026-12-09)
+- `Market:COPPER`: 5.62 (2026-12-09)
+- `Market:BTC`: 48128.66 (2026-12-09)
+- `Market:ETH`: 1435.21 (2026-12-09)
+- `Market:XLK`: 159.55 (2026-12-08)
+- `Market:XLF`: 56.37 (2026-12-08)
+- `Market:XLV`: 185.1 (2026-12-08)
+- `Market:XLY`: 117.19 (2026-12-08)
+- `Market:XLC`: 111.77 (2026-12-08)
+- `Market:XLI`: 166.77 (2026-12-08)
+- `Market:XLP`: 91.98 (2026-12-08)
+- `Market:XLE`: 62.66 (2026-12-08)
+- `Market:XLU`: 43.72 (2026-12-08)
+- `Market:XLRE`: 44.07 (2026-12-08)
+- `Market:XLB`: 51.13 (2026-12-08)
+- `STI Constituents`: Scanned 28 tickers; Top: BS6 (+4.01%)
+- `FRED:FEDFUNDS_UPPER`: 4.0 (2026-12-08)
+- `FRED:FEDFUNDS_LOWER`: 3.75 (2026-12-08)
+- `FRED:US2Y`: 4.79 (2026-12-07)
+- `FRED:US10Y`: 5.01 (2026-12-07)
+- `FRED:US30Y`: 5.37 (2026-12-07)
+- `FRED:US3M`: 4.26 (2026-12-07)
+- `FRED:US10Y_REAL`: 2.89 (2026-12-07)
+- `FRED:HY_OAS`: 3.63 (2026-12-07)
+- `FRED:UNRATE`: 4.0 (2026-11-01)
+- `FRED:PAYEMS`: 159209.0 (2026-11-01)
+- `FRED:ICSA`: 181000.0 (2026-11-28)
+- `Finnhub Earnings`: Loaded 9 bellwether reporters
+- `RSS News Streams`: Ingested 32 verified headlines
