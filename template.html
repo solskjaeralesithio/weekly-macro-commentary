@@ -306,7 +306,7 @@
         <div class="tile">
           <span class="tlabel">{{ t.label }}</span>
           <span class="tval num">{{ t.val }}</span>
-          <span class="chip {{ t.chip_cls }}" {% if narrative.tile_tooltips.get(t.key) %}data-tip="{{ narrative.tile_tooltips.get(t.key) }}"{% endif %}>{{ t.sub }}</span>
+          <span class="chip {{ t.chip_cls }}" {% if tooltips_map.get(t.key) %}data-tip="{{ tooltips_map.get(t.key) }}"{% endif %}>{{ t.sub }}</span>
         </div>
         {% endfor %}
       </div>
@@ -328,7 +328,7 @@
         <div class="tile">
           <span class="tlabel">{{ t.label }}</span>
           <span class="tval num">{{ t.val }}</span>
-          <span class="chip {{ t.chip_cls }}" {% if narrative.tile_tooltips.get(t.key) %}data-tip="{{ narrative.tile_tooltips.get(t.key) }}"{% endif %}>{{ t.sub }}</span>
+          <span class="chip {{ t.chip_cls }}" {% if tooltips_map.get(t.key) %}data-tip="{{ tooltips_map.get(t.key) }}"{% endif %}>{{ t.sub }}</span>
         </div>
         {% endfor %}
       </div>
@@ -350,7 +350,7 @@
         <div class="tile">
           <span class="tlabel">{{ t.label }}</span>
           <span class="tval num">{{ t.val }}</span>
-          <span class="chip {{ t.chip_cls }}" {% if narrative.tile_tooltips.get(t.key) %}data-tip="{{ narrative.tile_tooltips.get(t.key) }}"{% endif %}>{{ t.sub }}</span>
+          <span class="chip {{ t.chip_cls }}" {% if tooltips_map.get(t.key) %}data-tip="{{ tooltips_map.get(t.key) }}"{% endif %}>{{ t.sub }}</span>
         </div>
         {% endfor %}
       </div>
@@ -413,7 +413,7 @@
       </div>
     </section>
 
-    <!-- 8. EUROPE & ASIA-PACIFIC MARKETS (ORDERED BY MARKET SIZE & IMPORTANCE) -->
+    <!-- 8. EUROPE & ASIA-PACIFIC MARKETS -->
     <section id="global-markets">
       <div class="section-head">
         <h2>Europe &amp; Asia-Pacific markets</h2>
@@ -508,7 +508,7 @@
         <div class="tile">
           <span class="tlabel">{{ t.label }}</span>
           <span class="tval num">{{ t.val }}</span>
-          <span class="chip {{ t.chip_cls }}" {% if narrative.tile_tooltips.get(t.key) %}data-tip="{{ narrative.tile_tooltips.get(t.key) }}"{% endif %}>{{ t.sub }}</span>
+          <span class="chip {{ t.chip_cls }}" {% if tooltips_map.get(t.key) %}data-tip="{{ tooltips_map.get(t.key) }}"{% endif %}>{{ t.sub }}</span>
         </div>
         {% endfor %}
       </div>
@@ -564,7 +564,7 @@
                 <td class="ticker">{{ e.name }} ({{ e.symbol }})</td>
                 <td>{{ e.when }}</td>
                 <td class="num">{{ e.eps_est }}</td>
-                <td class="wrap-cell">{{ narrative.earnings_notes.get(e.symbol, e.fallback_note) }}</td>
+                <td class="wrap-cell">{{ earnings_notes_map.get(e.symbol, e.fallback_note) }}</td>
               </tr>
               {% endfor %}
             {% endfor %}
@@ -659,5 +659,3 @@
 </script>
 </body>
 </html>
-
-
